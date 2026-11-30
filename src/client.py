@@ -7,9 +7,9 @@ import sys
 import time
 from urllib.parse import urlsplit
 
-from reversetok48.argus import build_protobuf, encrypt_argus, resolve_persona
-from reversetok48.gorgon import gorgon
-from reversetok48.ladon import ladon
+from src.x_argus import build_protobuf, encrypt_argus, resolve_persona
+from src.x_gorgon import gorgon
+from src.x_ladon import ladon
 
 PERSONA = {
     "deviceId": "7713412407414343188",

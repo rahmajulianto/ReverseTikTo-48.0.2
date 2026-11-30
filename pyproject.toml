@@ -1,7 +1,7 @@
 [project]
-name = "reversetok48"
+name = "tiktok-48-0-2-signer"
 version = "1.0.0"
-description = "Offline TikTok 48.0.2 request signer (X-Argus, X-Gorgon, X-Ladon)"
+description = "TikTok 48.0.2 request signer (X-Argus, X-Gorgon, X-Ladon, X-Khronos, X-Ss-Stub)"
 requires-python = ">=3.10"
 dependencies = []
 
@@ -9,11 +9,11 @@ dependencies = []
 http = ["requests>=2.31"]
 
 [project.scripts]
-reversetok48 = "reversetok48.signer:main"
+tiktok482 = "src.client:main"
 
 [build-system]
 requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
-packages = ["reversetok48"]
+packages = ["src"]
