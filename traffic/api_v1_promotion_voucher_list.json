@@ -1,0 +1,637 @@
+{
+ "startedDateTime": "2026-11-30T03:19:20.296Z",
+ "time": 176,
+ "request": {
+  "method": "GET",
+  "url": "https://oec22-normal-alisg.tokopediax.com/api/v1/promotion/voucher/list?status=3&offset=0&count=10&voucher_filter_type=0&voucher_page_version=1&insertion_voucher_ids_str&&request_tag_from=h5&device_platform=android&os=android&ssmix=a&_rticket=1796008761778&channel=googleplay&aid=1233&app_name=musical_ly&version_code=480002&version_name=48.0.2&manifest_version_code=2024800020&update_version_code=2024800020&ab_version=48.0.2&resolution=1080*2122&dpi=460&device_type=Redmi%20Note%207&device_brand=Xiaomi&language=en&os_api=29&os_version=10&ac=wifi&is_pad=0&current_region=ID&app_type=normal&sys_region=US&last_install_time=1794439807&timezone_name=GMT&residence=ID&app_language=en&timezone_offset=0&host_abi=arm64-v8a&locale=en&ac2=wifi5g&uoo=0&op_region=ID&build_number=48.0.2&region=US&ts=1796008760&iid=7713795597757204242&device_id=7707058164441630216",
+  "httpVersion": "HTTP/2.0",
+  "cookies": [
+   {
+    "name": "uid_tt",
+    "value": "a4646919dd932163fa74b5c4a47151e3365272706444de6a328fd98bc196ef87"
+   },
+   {
+    "name": "uid_tt_ss",
+    "value": "a4646919dd932163fa74b5c4a47151e3365272706444de6a328fd98bc196ef87"
+   },
+   {
+    "name": "sid_tt",
+    "value": "6bd6d9c85a6d6bb5bb36457cfba1e692"
+   },
+   {
+    "name": "sessionid",
+    "value": "6bd6d9c85a6d6bb5bb36457cfba1e692"
+   },
+   {
+    "name": "sessionid_ss",
+    "value": "6bd6d9c85a6d6bb5bb36457cfba1e692"
+   },
+   {
+    "name": "store-idc",
+    "value": "alisg"
+   },
+   {
+    "name": "store-country-code",
+    "value": "id"
+   },
+   {
+    "name": "store-country-code-src",
+    "value": "uid"
+   },
+   {
+    "name": "tt-target-idc",
+    "value": "alisg"
+   },
+   {
+    "name": "sid_guard",
+    "value": "6bd6d9c85a6d6bb5bb36457cfba1e692%7C1796008024%7C13983918%7CMon%2C+10-May-2027+23%3A32%3A22+GMT"
+   },
+   {
+    "name": "tt_session_tlb_tag",
+    "value": "sttt%7C3%7Ca9bZyFpta7W7NkV8-6Hmkv_________FaDEZjrKogotqbRb0biw0uMvNRYQzaZnZJoByLmMF76k%3D"
+   },
+   {
+    "name": "install_id",
+    "value": "7713795597757204242"
+   },
+   {
+    "name": "ttreq",
+    "value": "1$6ce7aedc26176a84428db6abf338630c980311c4"
+   },
+   {
+    "name": "passport_csrf_token",
+    "value": "c5e4963cca31335cd94808b00203f4ce"
+   },
+   {
+    "name": "passport_csrf_token_default",
+    "value": "c5e4963cca31335cd94808b00203f4ce"
+   },
+   {
+    "name": "odin_tt",
+    "value": "1be00b032def14ee466e5d99e451ef756427025c9670bc564b8c01bbfd33f2323be7babcaa8d03a002ace412908d8756e1025d6702b31f31bc792143df07addbdc6bdce94b11208388b22c1107f53665"
+   },
+   {
+    "name": "BUYER_TOKEN",
+    "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJVc2VySWQiOjc3MDcwNjAxNTYzNjI5MzMyNjYsIk9lY1VpZCI6NzQ5NTAzNjQxMDYyODgzNDkxMiwiUGlnZW9uVWlkIjo3NzEzNzk2MzExNzM2MjM5OTI0LCJleHAiOjE3OTYwOTQ1NjgsIm5iZiI6MTc5NjAwNzE2OH0.HSWWw40NxAtt9JBtZ4Evfpj7yXZYeRUufvbmjQr8eX8"
+   },
+   {
+    "name": "msToken",
+    "value": "mQrt2pengjIpGHMlP7QE98IY15noU6uVWbESTzNoEJgufORob6M2ZDSK1lSB0zkx87MviZay1hxieSVUe5kVHhqvdnmuEtbg9NY3Shiweag="
+   },
+   {
+    "name": "store-country-sign",
+    "value": "MEIEDIIQFDscJ7Pl75ZEpQQg8kk35__YcEDq5nhsBfQPzG6cEhWV8sEwc51YpgyMeY0EEA2eOA6HLHz31H9AxwL_5sI"
+   },
+   {
+    "name": "user_oec_info",
+    "value": "0a53fe22ee1585ac2e7ec4f6451d1635df255632a9bf3b4504f95ab256b76413f8767fe9097c8494d4ec1d718ced8f61eff56e0ce6ea8f362de1d2001d0d5fdba9777d39576e5803f4bfc2555122531147e59591041a490a3c00000000000000000000513309ded06422c276776ab67005e3f2fc15815c783e0ecb95e0410c80422d1b3dee63509f19f2435e7a22e1bf971e649bcd109cffa20e1886d2f6f20d2201048ff1d700"
+   }
+  ],
+  "headers": [
+   {
+    "name": ":method",
+    "value": "GET"
+   },
+   {
+    "name": ":authority",
+    "value": "oec22-normal-alisg.tokopediax.com"
+   },
+   {
+    "name": ":path",
+    "value": "/api/v1/promotion/voucher/list?status=3&offset=0&count=10&voucher_filter_type=0&voucher_page_version=1&insertion_voucher_ids_str&&request_tag_from=h5&device_platform=android&os=android&ssmix=a&_rticket=1796008761778&channel=googleplay&aid=1233&app_name=musical_ly&version_code=480002&version_name=48.0.2&manifest_version_code=2024800020&update_version_code=2024800020&ab_version=48.0.2&resolution=1080*2122&dpi=460&device_type=Redmi%20Note%207&device_brand=Xiaomi&language=en&os_api=29&os_version=10&ac=wifi&is_pad=0&current_region=ID&app_type=normal&sys_region=US&last_install_time=1794439807&timezone_name=GMT&residence=ID&app_language=en&timezone_offset=0&host_abi=arm64-v8a&locale=en&ac2=wifi5g&uoo=0&op_region=ID&build_number=48.0.2&region=US&ts=1796008760&iid=7713795597757204242&device_id=7707058164441630216"
+   },
+   {
+    "name": ":scheme",
+    "value": "https"
+   },
+   {
+    "name": "cookie",
+    "value": "uid_tt=a4646919dd932163fa74b5c4a47151e3365272706444de6a328fd98bc196ef87"
+   },
+   {
+    "name": "cookie",
+    "value": "uid_tt_ss=a4646919dd932163fa74b5c4a47151e3365272706444de6a328fd98bc196ef87"
+   },
+   {
+    "name": "cookie",
+    "value": "sid_tt=6bd6d9c85a6d6bb5bb36457cfba1e692"
+   },
+   {
+    "name": "cookie",
+    "value": "sessionid=6bd6d9c85a6d6bb5bb36457cfba1e692"
+   },
+   {
+    "name": "cookie",
+    "value": "sessionid_ss=6bd6d9c85a6d6bb5bb36457cfba1e692"
+   },
+   {
+    "name": "cookie",
+    "value": "store-idc=alisg"
+   },
+   {
+    "name": "cookie",
+    "value": "store-country-code=id"
+   },
+   {
+    "name": "cookie",
+    "value": "store-country-code-src=uid"
+   },
+   {
+    "name": "cookie",
+    "value": "tt-target-idc=alisg"
+   },
+   {
+    "name": "cookie",
+    "value": "sid_guard=6bd6d9c85a6d6bb5bb36457cfba1e692%7C1796008024%7C13983918%7CMon%2C+10-May-2027+23%3A32%3A22+GMT"
+   },
+   {
+    "name": "cookie",
+    "value": "tt_session_tlb_tag=sttt%7C3%7Ca9bZyFpta7W7NkV8-6Hmkv_________FaDEZjrKogotqbRb0biw0uMvNRYQzaZnZJoByLmMF76k%3D"
+   },
+   {
+    "name": "cookie",
+    "value": "install_id=7713795597757204242"
+   },
+   {
+    "name": "cookie",
+    "value": "ttreq=1$6ce7aedc26176a84428db6abf338630c980311c4"
+   },
+   {
+    "name": "cookie",
+    "value": "passport_csrf_token=c5e4963cca31335cd94808b00203f4ce"
+   },
+   {
+    "name": "cookie",
+    "value": "passport_csrf_token_default=c5e4963cca31335cd94808b00203f4ce"
+   },
+   {
+    "name": "cookie",
+    "value": "odin_tt=1be00b032def14ee466e5d99e451ef756427025c9670bc564b8c01bbfd33f2323be7babcaa8d03a002ace412908d8756e1025d6702b31f31bc792143df07addbdc6bdce94b11208388b22c1107f53665"
+   },
+   {
+    "name": "cookie",
+    "value": "BUYER_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJVc2VySWQiOjc3MDcwNjAxNTYzNjI5MzMyNjYsIk9lY1VpZCI6NzQ5NTAzNjQxMDYyODgzNDkxMiwiUGlnZW9uVWlkIjo3NzEzNzk2MzExNzM2MjM5OTI0LCJleHAiOjE3OTYwOTQ1NjgsIm5iZiI6MTc5NjAwNzE2OH0.HSWWw40NxAtt9JBtZ4Evfpj7yXZYeRUufvbmjQr8eX8"
+   },
+   {
+    "name": "cookie",
+    "value": "msToken=mQrt2pengjIpGHMlP7QE98IY15noU6uVWbESTzNoEJgufORob6M2ZDSK1lSB0zkx87MviZay1hxieSVUe5kVHhqvdnmuEtbg9NY3Shiweag="
+   },
+   {
+    "name": "cookie",
+    "value": "store-country-sign=MEIEDIIQFDscJ7Pl75ZEpQQg8kk35__YcEDq5nhsBfQPzG6cEhWV8sEwc51YpgyMeY0EEA2eOA6HLHz31H9AxwL_5sI"
+   },
+   {
+    "name": "cookie",
+    "value": "user_oec_info=0a53fe22ee1585ac2e7ec4f6451d1635df255632a9bf3b4504f95ab256b76413f8767fe9097c8494d4ec1d718ced8f61eff56e0ce6ea8f362de1d2001d0d5fdba9777d39576e5803f4bfc2555122531147e59591041a490a3c00000000000000000000513309ded06422c276776ab67005e3f2fc15815c783e0ecb95e0410c80422d1b3dee63509f19f2435e7a22e1bf971e649bcd109cffa20e1886d2f6f20d2201048ff1d700"
+   },
+   {
+    "name": "x-bd-kmsv",
+    "value": "0"
+   },
+   {
+    "name": "x-ss-req-ticket",
+    "value": "1796008761785"
+   },
+   {
+    "name": "content-type",
+    "value": "application/json"
+   },
+   {
+    "name": "x-tt-pba-encode",
+    "value": "4020"
+   },
+   {
+    "name": "x-tt-referer",
+    "value": "https://oec-api.tiktokv.com/view/fe_tiktok_ecommerce_voucher/index.html"
+   },
+   {
+    "name": "sdk-version",
+    "value": "2"
+   },
+   {
+    "name": "x-tt-token",
+    "value": "036bd6d9c85a6d6bb5bb36457cfba1e692010c9fa91aca2fb6abf27257c423650621a846a74aac2f756f7aafc7b65126ada0acc2088fa24266056cce150f2755fbc896015e5c7f382f76b08647b8006bcc6d64b6d9a9a27758027685bfeec5deb056d--0a4e0a202955f1835343b524c34d32160142c725fe9e0689d7a5cca0dccfd2ea735a78d71220a4b37e9064366e60581f781dcdbf9f19e2efa079e0c38f2f7232e8b64853f1eb1801220674696b746f6b-3.0.1"
+   },
+   {
+    "name": "passport-sdk-version",
+    "value": "1"
+   },
+   {
+    "name": "oec-cs-si-a",
+    "value": "2"
+   },
+   {
+    "name": "oec-cs-sdk-version",
+    "value": "v10.03.05.01-bugfix-ov-android_V34"
+   },
+   {
+    "name": "oec-cs-si-b",
+    "value": "1"
+   },
+   {
+    "name": "oec-cs-egl",
+    "value": "jDCF,Gj;D9C.kCACBC.l;CC,DG9DFC88ED99A,FG9Hj;D9CGj8AE,.k,FAB.lCB,E_q,G,FFB8G9Hj8AE,GjF8E9.k8.l8GB8;,G9HjF8E9GjED,D.k8.l8GFDCG9HjED,DGj8AE,.k8.l8GD,8,G9Hj8AE,Gj,889.k8.l8GD8AEG8HjAAEDCGj8AE,.kDDBC;.l8_4988B8G,,FBG8Hj9AB;GjAAEDC.k8.l8GEB9G8HjD;AFGj9AB;.kB9FB.l8,D,_q8GFF8G8HjCCC9GjD;AF.k8;8,.lFE98_q9,GBA,AG8H"
+   },
+   {
+    "name": "oec-vc-sdk-version",
+    "value": "3.2.4.i18n"
+   },
+   {
+    "name": "rpc-persist-pns-region-1",
+    "value": "ID|1643084|1642668"
+   },
+   {
+    "name": "rpc-persist-pns-region-2",
+    "value": "ID|1643084|1642668"
+   },
+   {
+    "name": "rpc-persist-pns-region-3",
+    "value": "ID|1643084|1642668"
+   },
+   {
+    "name": "x-vc-bdturing-sdk-version",
+    "value": "2.4.4.i18n"
+   },
+   {
+    "name": "x-tt-request-tag",
+    "value": "n=0;nr=111;bg=0;s=-1;p=0"
+   },
+   {
+    "name": "x-tt-store-region",
+    "value": "id"
+   },
+   {
+    "name": "x-tt-store-region-src",
+    "value": "uid"
+   },
+   {
+    "name": "rpc-persist-pyxis-policy-v-tnc",
+    "value": "1"
+   },
+   {
+    "name": "x-ss-dp",
+    "value": "1233"
+   },
+   {
+    "name": "x-tt-trace-id",
+    "value": "00-2a76db6f106af4f8911ad146088704d1-2a76db6f106af4f8-01"
+   },
+   {
+    "name": "user-agent",
+    "value": "com.zhiliaoapp.musically/2024800020 (Linux; U; Android 10; en; Redmi Note 7; Build/QKQ1.190910.002; Cronet/TTNetVersion:61c46069 2026-11-11 QuicVersion:11b0c8c6 2026-10-27)"
+   },
+   {
+    "name": "accept-encoding",
+    "value": "gzip, deflate, br"
+   },
+   {
+    "name": "x-argus",
+    "value": "DNs1Py1I1nG+ukPJSBYe5qeW6i5TGC7YVETIBgUEk3LUueLK8renkX4+3mbxFtiiGujP6jOR3bBPLEt0hyAsFLFLikfMjIn9Lo8qT0kb7QGtRZKLJQ+uYMHJqkMYu++gi6Ieb6qDNEI43wTh6WphSmNdh9dn3ol9t7QpkU3cUcE9q2YnCBEJQLvtntNYg0A32EYtD4qIvG887Qq8xEPqc5sqJrMSzVZelXNX/f59lAaMtAPpwb2CHOB69QlQUJuqD3m1l4ob6znIumlgIDsbawz3/rc5bEL6Hmb1P1w5pzA7DDkgr+5njlp6lzigNjOiO5hunyHSFy4vER6cRpFZAKLXdwgZq5Cm26ZD7MlUvCndSOcpE5KgwDXY47LRHRYTZUezUw9GFcHZQRXMVm9wlChlnYb7kR30C0z2kyK182DX0om+RLffmTZwWKSe5gBcGeBNP3gxg9Mt9SrMZo+fmF6es14BRqPb4gPqUN/EDpRxLnzrocK0g70qi9LkQ3EKWHWXT1znZC+RGwsbckH4jxgQbh5mBJaoNCpxRD2MZFFCpCeUwF27ikLmAO80nHzPvphW4TFsg6G1Em+3YjssX/Blje1MxTey3pirM33NhRRKterFfr0Qg2SHUxk8I3y9KOjBJXVOqeBVbFaT4xk90PuHJZDlgJtUcZ5Xx+YkaNMidg8Zzlj5RVNEAtTctfXSzsqxSSv64hvn6DgMyBvfzSawTdZAHs2jNr0Mq7qSFLSULzCd5Xq7mPwC5lXVslOsUrqu5aIz7kXcTP8SixfRIiqb"
+   },
+   {
+    "name": "x-gorgon",
+    "value": "8404c029100068514781eaa68543626057379aa627341e0fdad5"
+   },
+   {
+    "name": "x-khronos",
+    "value": "1796008762"
+   },
+   {
+    "name": "x-ladon",
+    "value": "DDcYSJa62dYiC6dFYvxJTiSJltK+9LiXLGy4UWKTmHTW8Jff"
+   },
+   {
+    "name": "o-bruc-ntid",
+    "value": "q+8BAwEABA8AAQAAAMcaWCeCAAABRwlUim2dw+41q0xLxFCGx4G4ssf8XlZYHpJNVsylblbFxu8uCS8mT9mhli+gmtyBVI89G4Bl1ASz+oRkYYoMmKi1opqZBr5RECraKOjrNbiawfR/akRKXsZ3YuJUvzlZeNy+Llz5eavUTHPEQpRzPdf+0/K2FebEHH0tJXx/uaxRc8keVdxDmEuet8Vt3KzPV2hbu349W91jSQDyYn+V3bCIvIPdQDAZg2/TV68IwOQS9DUuUWPKCYCmqXYF1joZJ7FqqhUlAabwdMLUFoUwp2AIsCoUz3izbG2z0f3V5Hkx1uiiok4AqG6P6VVOkqJGBFrYHoyO8PR+4KMQDnJYIT6v0+TzpQnwYHyb1g+MVd1b+UphuxuEPPPCtL6pHxzpb0b3yCAZHfQn2pu4AtWGdI50+/BVNUJhVXDwzDk5Dn8qP/LiVBLGCNKeAl8="
+   },
+   {
+    "name": "x-tts-csid",
+    "value": "yNkBAwIACWEACRqKwr8AAADHAAABVwtqf9PL0shn26LQrCqEYEuOUVy3X6r4FITkhPPhqUl5KfckvHDo0CHdTZYqkoFPnGufYAxOKfdZYSLcEyqq+4JfwgMyMMNPOkUsZ6CW+hjZ7D1nHHR6ga9NiGxQSnw1c+/MjBUBUQqOeJKuqR4cutZpbNyKJa3fOdOga9SBWXywBT7zmrz28TnG55rtSEjEKxF2hkK85MX9Y+KJ4l1wxz9XycJPGQmiESovYDAC5WZeZoXofJcfJAwrm0cNrLnP4qgcpvmaObBY69JpoTZcj0fbUzmhdVyM2Ml+UxXUlNIS2EOYp2n4w9KXXMeB9frvktYOD81/ctr7obh03lgMsBtIJjB2Qd9U5qHmWMyaAh6z/EWrlcl8u1rOAlMgelDpoOvczXQVAZc1Qy4wGmdMHpaxnUjtlURCcL79mWZMq5BAh9M0gR3cWldvouvxGycxoWnrah0S5CQHvc8u"
+   }
+  ],
+  "queryString": [
+   {
+    "name": "status",
+    "value": "3"
+   },
+   {
+    "name": "offset",
+    "value": "0"
+   },
+   {
+    "name": "count",
+    "value": "10"
+   },
+   {
+    "name": "voucher_filter_type",
+    "value": "0"
+   },
+   {
+    "name": "voucher_page_version",
+    "value": "1"
+   },
+   {
+    "name": "insertion_voucher_ids_str",
+    "value": ""
+   },
+   {
+    "name": "",
+    "value": ""
+   },
+   {
+    "name": "request_tag_from",
+    "value": "h5"
+   },
+   {
+    "name": "device_platform",
+    "value": "android"
+   },
+   {
+    "name": "os",
+    "value": "android"
+   },
+   {
+    "name": "ssmix",
+    "value": "a"
+   },
+   {
+    "name": "_rticket",
+    "value": "1796008761778"
+   },
+   {
+    "name": "channel",
+    "value": "googleplay"
+   },
+   {
+    "name": "aid",
+    "value": "1233"
+   },
+   {
+    "name": "app_name",
+    "value": "musical_ly"
+   },
+   {
+    "name": "version_code",
+    "value": "480002"
+   },
+   {
+    "name": "version_name",
+    "value": "48.0.2"
+   },
+   {
+    "name": "manifest_version_code",
+    "value": "2024800020"
+   },
+   {
+    "name": "update_version_code",
+    "value": "2024800020"
+   },
+   {
+    "name": "ab_version",
+    "value": "48.0.2"
+   },
+   {
+    "name": "resolution",
+    "value": "1080*2122"
+   },
+   {
+    "name": "dpi",
+    "value": "460"
+   },
+   {
+    "name": "device_type",
+    "value": "Redmi%20Note%207"
+   },
+   {
+    "name": "device_brand",
+    "value": "Xiaomi"
+   },
+   {
+    "name": "language",
+    "value": "en"
+   },
+   {
+    "name": "os_api",
+    "value": "29"
+   },
+   {
+    "name": "os_version",
+    "value": "10"
+   },
+   {
+    "name": "ac",
+    "value": "wifi"
+   },
+   {
+    "name": "is_pad",
+    "value": "0"
+   },
+   {
+    "name": "current_region",
+    "value": "ID"
+   },
+   {
+    "name": "app_type",
+    "value": "normal"
+   },
+   {
+    "name": "sys_region",
+    "value": "US"
+   },
+   {
+    "name": "last_install_time",
+    "value": "1794439807"
+   },
+   {
+    "name": "timezone_name",
+    "value": "GMT"
+   },
+   {
+    "name": "residence",
+    "value": "ID"
+   },
+   {
+    "name": "app_language",
+    "value": "en"
+   },
+   {
+    "name": "timezone_offset",
+    "value": "0"
+   },
+   {
+    "name": "host_abi",
+    "value": "arm64-v8a"
+   },
+   {
+    "name": "locale",
+    "value": "en"
+   },
+   {
+    "name": "ac2",
+    "value": "wifi5g"
+   },
+   {
+    "name": "uoo",
+    "value": "0"
+   },
+   {
+    "name": "op_region",
+    "value": "ID"
+   },
+   {
+    "name": "build_number",
+    "value": "48.0.2"
+   },
+   {
+    "name": "region",
+    "value": "US"
+   },
+   {
+    "name": "ts",
+    "value": "1796008760"
+   },
+   {
+    "name": "iid",
+    "value": "7713795597757204242"
+   },
+   {
+    "name": "device_id",
+    "value": "7707058164441630216"
+   }
+  ],
+  "headersSize": 6463,
+  "bodySize": 0,
+  "_status": "completed",
+  "_startTimestamp": 1796008760296541,
+  "_endTimestamp": 1796008760297039
+ },
+ "response": {
+  "status": 200,
+  "statusText": "",
+  "httpVersion": "HTTP/2.0",
+  "cookies": [
+   {
+    "name": "user_oec_info",
+    "value": "0a5369ca8bbd079d2e14158cd92053b66bad33e49ba3437c438ba4e92c9964268c656b9c3861186f35022199b63f3637f3c9d81afeff96d1474a63d104364b190de4dd28d34986cc4c7a95e9046c237e16702db6a71a490a3c00000000000000000000513309ded06422c276776ab67005e3f2fc15815c783e0ecb95e0410c80422d1b3dee63509f19f2435e7a22e1bf971e649bcd1081fea20e1886d2f6f20d2201044fb01a41"
+   }
+  ],
+  "headers": [
+   {
+    "name": ":status",
+    "value": "200"
+   },
+   {
+    "name": "date",
+    "value": "Mon, 30 Nov 2026 03:19:21 GMT"
+   },
+   {
+    "name": "content-type",
+    "value": "application/json; charset=utf-8"
+   },
+   {
+    "name": "vary",
+    "value": "Accept-Encoding"
+   },
+   {
+    "name": "x-tt-logid",
+    "value": "202611301119214540FCA8BE7A852D985C"
+   },
+   {
+    "name": "tokopro-toko-login",
+    "value": "0"
+   },
+   {
+    "name": "tt_stable",
+    "value": "1"
+   },
+   {
+    "name": "x-tt-oec-real-idc",
+    "value": "Singapore-Central"
+   },
+   {
+    "name": "x-tt-oec-dispatcher-strategy",
+    "value": "StrategyPass"
+   },
+   {
+    "name": "set-cookie",
+    "value": "user_oec_info=0a5369ca8bbd079d2e14158cd92053b66bad33e49ba3437c438ba4e92c9964268c656b9c3861186f35022199b63f3637f3c9d81afeff96d1474a63d104364b190de4dd28d34986cc4c7a95e9046c237e16702db6a71a490a3c00000000000000000000513309ded06422c276776ab67005e3f2fc15815c783e0ecb95e0410c80422d1b3dee63509f19f2435e7a22e1bf971e649bcd1081fea20e1886d2f6f20d2201044fb01a41; max-age=31536000; path=/"
+   },
+   {
+    "name": "strict-transport-security",
+    "value": "max-age=31536000; includeSubDomains"
+   },
+   {
+    "name": "access-control-expose-headers",
+    "value": "x-tt-traceflag,x-tt-logid"
+   },
+   {
+    "name": "tt-idc-switch",
+    "value": "10000@20261127052358"
+   },
+   {
+    "name": "server-timing",
+    "value": "inner; dur=149,inner; dur=139"
+   },
+   {
+    "name": "x-tt-trace-host",
+    "value": "011fc9fd571a8d9b3f215583268a28904489fe034ed3890d8412d4b62c4a77e401386346f047fc92dc95ea014290e797f9d5ad6fc119a5c68450c3644ec0bd58e63c71145e0e80a35b7a90d024a4007d6b8797c288c691e524ee4d2f47ff28f5c0"
+   },
+   {
+    "name": "x-tt-trace-tag",
+    "value": "id=22;cdn-cache=miss"
+   },
+   {
+    "name": "x-tt-trace-id",
+    "value": "00-2a76db6f106af4f8911ad146088704d1-2a76db6f106af4f8-01"
+   },
+   {
+    "name": "content-encoding",
+    "value": "br"
+   },
+   {
+    "name": "server",
+    "value": "TLB"
+   },
+   {
+    "name": "via",
+    "value": "1.1 google"
+   },
+   {
+    "name": "alt-svc",
+    "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+   }
+  ],
+  "content": {
+   "size": 23594,
+   "mimeType": "application/json",
+   "text": "{\"code\":0,\"message\":\"success\",\"data\":{\"vouchers\":[{\"voucher_id\":\"7710603792878012178\",\"voucher_type_id\":\"7708720286520067848\",\"status\":3,\"cost_type\":1,\"cost_role\":2,\"reduction_type\":1,\"claim_user_type\":2,\"use_limit_type\":0,\"claim_time\":1795264857,\"usable_start_time\":1795264857,\"usable_end_time\":1795280400,\"main_order_id\":\"\",\"face_value\":\"30000\",\"voucher_business_type\":\"0\",\"cost_role_id\":\"2603771\",\"vap_schema_type\":0,\"background\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/67f8e8cc0d3ccf15d1348b8702bd5efa.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/67f8e8cc0d3ccf15d1348b8702bd5efa.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580\\u0026t=555f072d\\u0026ps=933b5bde\\u0026shp=fac81ece\\u0026shcp=9b759fb9\\u0026idc=my\\u0026from=4207419086\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/67f8e8cc0d3ccf15d1348b8702bd5efa.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580\\u0026t=555f072d\\u0026ps=933b5bde\\u0026shp=fac81ece\\u0026shcp=9b759fb9\\u0026idc=my\\u0026from=4207419086\"]},\"voucher_restriction\":{\"is_limited\":false},\"label_text_list\":[{\"text\":\"New customer\"}],\"labels\":[{\"style\":1,\"text\":\"New customer\",\"label_type\":1,\"label_style_config\":\"{\\\"labelContainer\\\":{\\\"light\\\":{\\\"borderRadius\\\":\\\"2px\\\",\\\"backgroundColor\\\":\\\"rgba(254, 44, 85, 0.06)\\\"},\\\"dark\\\":{\\\"borderRadius\\\":\\\"2px\\\",\\\"backgroundColor\\\":\\\"rgba(255, 59, 92, 0.06)\\\"}},\\\"labelText\\\":{\\\"light\\\":{\\\"fontSize\\\":\\\"10px\\\",\\\"fontWeight\\\":\\\"500\\\",\\\"lineHeight\\\":\\\"130%\\\",\\\"color\\\":\\\"#E10543\\\"},\\\"dark\\\":{\\\"fontSize\\\":\\\"10px\\\",\\\"fontWeight\\\":\\\"500\\\",\\\"lineHeight\\\":\\\"130%\\\",\\\"color\\\":\\\"#FF576F\\\"}}}\"}],\"claimable_start_time\":1794762000,\"claimable_end_time\":1800032399,\"threshold_info\":{\"threshold_type\":1,\"require_amount\":\"0\",\"require_quantity\":0},\"selected\":false,\"promotion_id\":\"\",\"is_best\":false,\"selectable\":true,\"has_multi_count\":false,\"voucher_label_map\":{\"1\":{\"position\":1},\"2\":{\"position\":2,\"voucher_label_list\":[{\"style\":1,\"text\":\"New customer\",\"label_type\":1,\"label_style_config\":\"{\\\"labelContainer\\\":{\\\"light\\\":{\\\"borderRadius\\\":\\\"2px\\\",\\\"backgroundColor\\\":\\\"rgba(254, 44, 85, 0.06)\\\"},\\\"dark\\\":{\\\"borderRadius\\\":\\\"2px\\\",\\\"backgroundColor\\\":\\\"rgba(255, 59, 92, 0.06)\\\"}},\\\"labelText\\\":{\\\"light\\\":{\\\"fontSize\\\":\\\"10px\\\",\\\"fontWeight\\\":\\\"500\\\",\\\"lineHeight\\\":\\\"130%\\\",\\\"color\\\":\\\"#E10543\\\"},\\\"dark\\\":{\\\"fontSize\\\":\\\"10px\\\",\\\"fontWeight\\\":\\\"500\\\",\\\"lineHeight\\\":\\\"130%\\\",\\\"color\\\":\\\"#FF576F\\\"}}}\"},{\"style\":1,\"text\":\"TikTok Shop coupons\",\"label_type\":100,\"label_style_config\":\"{\\\"labelContainer\\\":{\\\"light\\\":{\\\"borderRadius\\\":\\\"2px\\\",\\\"backgroundColor\\\":\\\"rgba(254, 44, 85, 0.06)\\\"},\\\"dark\\\":{\\\"borderRadius\\\":\\\"2px\\\",\\\"backgroundColor\\\":\\\"rgba(255, 59, 92, 0.06)\\\"}},\\\"labelText\\\":{\\\"light\\\":{\\\"fontSize\\\":\\\"10px\\\",\\\"fontWeight\\\":\\\"500\\\",\\\"lineHeight\\\":\\\"130%\\\",\\\"color\\\":\\\"#E10543\\\"},\\\"dark\\\":{\\\"fontSize\\\":\\\"10px\\\",\\\"fontWeight\\\":\\\"500\\\",\\\"lineHeight\\\":\\\"130%\\\",\\\"color\\\":\\\"#FF576F\\\"}}}\"}]},\"3\":{\"position\":3},\"4\":{\"position\":4,\"voucher_label_list\":[{\"style\":2,\"image\":{\"height\":60,\"width\":60,\"mimetype\":\"\",\"thumb_uri\":\"\",\"uri\":\"tos-maliva-i-acgf4d7es9-us/product_icon_light.png\",\"url_list\":[\"https://p16-oec-va.ibyteimg.com/tos-maliva-i-acgf4d7es9-us/product_icon_light.png~tplv-o3syd03w52-origin-png.png?dr=15574\\u0026t=555f072d\\u0026ps=933b5bde\\u0026shp=cde50ccb\\u0026shcp=fac81ece\\u0026idc=my\\u0026from=3454340299\",\"https://p19-oec-va.ibyteimg.com/tos-maliva-i-acgf4d7es9-us/product_icon_light.png~tplv-o3syd03w52-origin-png.png?dr=15574\\u0026t=555f072d\\u0026ps=933b5bde\\u0026shp=cde50ccb\\u0026shcp=fac81ece\\u0026idc=my\\u0026from=3454340299\"]},\"label_type\":12,\"label_style_config\":\"{\\\"labelContainer\\\":{\\\"light\\\":{\\\"borderRadius\\\":\\\"2px\\\"},\\\"dark\\\":{\\\"borderRadius\\\":\\\"2px\\\"}},\\\"labelText\\\":{}}\",\"dark_image\":{\"height\":60,\"width\":60,\"mimetype\":\"\",\"thumb_uri\":\"\",\"uri\":\"tos-maliva-i-acgf4d7es9-us/product_icon_dark.png\",\"url_list\":[\"https://p16-oec-va.ibyteimg.com/tos-maliva-i-acgf4d7es9-us/product_icon_dark.png~tplv-o3syd03w52-origin-png.png?dr=15574\\u0026t=555f072d\\u0026ps=933b5bde\\u0026shp=cde50ccb\\u0026shcp=fac81ece\\u0026idc=my\\u0026from=3454340299\",\"https://p19-oec-va.ibyteimg.com/tos-maliva-i-acgf4d7es9-us/product_icon_dark.png~tplv-o3syd03w52-origin-png.png?dr=15574\\u0026t=555f072d\\u0026ps=933b5bde\\u0026shp=cde50ccb\\u0026shcp=fac81ece\\u0026idc=my\\u0026from=3454340299\"]}},{\"style\":1,\"text\":\"Product\",\"label_type\":17,\"label_style_config\":\"{\\\"labelContainer\\\":{\\\"light\\\":{\\\"borderRadius\\\":\\\"2px\\\",\\\"backgroundColor\\\":\\\"rgba(254, 44, 85, 0.06)\\\"},\\\"dark\\\":{\\\"borderRadius\\\":\\\"2px\\\",\\\"backgroundColor\\\":\\\"rgba(255, 59, 92, 0.06)\\\"}},\\\"labelText\\\":{\\\"light\\\":{\\\"fontSize\\\":\\\"10px\\\",\\\"fontWeight\\\":\\\"500\\\",\\\"lineHeight\\\":\\\"130%\\\",\\\"color\\\":\\\"#E10543\\\"},\\\"dark\\\":{\\\"fontSize\\\":\\\"10px\\\",\\\"fontWeight\\\":\\\"500\\\",\\\"lineHeight\\\":\\\"130%\\\",\\\"color\\\":\\\"#FF576F\\\"}}}\"}]}},\"status_text\":\"Claimed\",\"cost_role_text\":\"TikTok Shop coupons\",\"discount_text\":\"Rp30rb off\",\"threshold_text\":\"No min. spend\",\"use_limit_text\":\"This coupon has expired.\",\"orientation_text\":\"New customer\",\"odp_schema\":\"\",\"scope_text\":\"New customer\",\"exclusions_text\":\"\",\"currency_symbol\":\"Rp\",\"button_text\":\"\",\"valid_time_text\":\"Valid from 11/21/2026 - 11/21/2026\",\"vap_schema\":\"\",\"valid_time_text_style\":0,\"claim_limit_text\":\"\",\"shop_name_text\":\"Platform\",\"residual_quantity_text\":\"\",\"used_count\":0,\"total_count\":0,\"claimed_count\":0,\"residual_quantity_text_style\":0,\"unusable_reason_text\":\"\",\"button_state\":0,\"shop_schema\":\"\",\"discount_limit\":\"\",\"discount_limit_text\":\"\",\"ladder_info\":[{\"regions\":\"\",\"ladder_info_list\":[{\"face_value\":\"30000\",\"required_amount\":\"\"}]}],\"applicable_shipping_text\":\"\",\"usable_reminder_text\":\"\",\"live_pill_text\":\"\",\"live_pill_icon\":{},\"face_value_format_text\":\"Rp30rb\",\"shop_photo\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584\\u0026t=555f072d\\u0026ps=933b5bde\\u0026shp=fac81ece\\u0026shcp=9b759fb9\\u0026idc=my\\u0026from=4207419086\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584\\u0026t=555f072d\\u0026ps=933b5bde\\u0026shp=fac81ece\\u0026shcp=9b759fb9\\u0026idc=my\\u0026from=4207419086\"]},\"voucher_display_type\":1,\"tc_lines\":[{\"key\":\"Terms and conditions\",\"value\":\"ec_shop_coupon_cell_tc_tcdetail_content\",\"type\":9,\"item_key\":\"\",\"link\":\"\",\"is_from_tc_data\":true}],\"user_group_text\":\"\",\"cost_type_raw_text\":\"\",\"benefit_text\":\"\",\"discount_limit_rich_text\":\"\",\"da_info\":\"{\\\"coupon_type\\\":\\\"0\\\",\\\"coupon_name\\\":\\\"30000\\\",\\\"threshold_amount\\\":\\\"0\\\",\\\"coupon_type_info\\\":\\\"{\\\\\\\"cost_role\\\\\\\":\\\\\\\"platform\\\\\\\",\\\\\\\"business_type\\\\\\\":\\\\\\\"no_min_spend\\\\\\\",\\\\\\\"user_type\\\\\\\":\\\\\\\"platform_new_user\\\\\\\",\\\\\\\"channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"task_type\\\\\\\":\\\\\\\"no\\\\\\\",\\\\\\\"use_channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"extra_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"coupon_enhance_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"logistics_services\\\\\\\":\\\\\\\"\\\\\\\"}\\\",\\\"coupon_cost_role\\\":\\\"platform\\\",\\\"coupon_style\\\":\\\"normal\\\",\\\"shop_id\\\":\\\"\\\",\\\"available_limit\\\":\\\"\\\",\\\"coupon_id\\\":\\\"7710603792878012178\\\",\\\"coupon_type_id\\\":\\\"7708720286520067848\\\",\\\"task_type\\\":\\\"no\\\",\\\"residual_claim_quantity\\\":\\\"100795827\\\",\\\"is_coupon_usable\\\":1,\\\"unusable_reason_type\\\":\\\"\\\",\\\"is_from_cashback\\\":0,\\\"promotion_label_level\\\":\\\"\\\",\\\"promotion_code\\\":\\\"\\\",\\\"dmp_set_id\\\":\\\"no\\\",\\\"product_scope\\\":1,\\\"rights_cnt\\\":0,\\\"rights_content\\\":\\\"\\\",\\\"source_key\\\":\\\"\\\",\\\"template_key\\\":\\\"\\\",\\\"coupon_enhance_info\\\":\\\"\\\",\\\"promotion_container_type\\\":\\\"commodity_coupons\\\",\\\"coupon_amount_value\\\":\\\"30000\\\",\\\"coupon_threshold_value\\\":\\\"0\\\",\\\"valid_time_start\\\":0,\\\"valid_time_end\\\":0,\\\"benefit_type\\\":\\\"\\\",\\\"is_plus_tag\\\":0,\\\"coupon_deduction_value\\\":\\\"\\\",\\\"coupon_logo_type\\\":[\\\"product_icon\\\",\\\"product_coupon\\\",\\\"platform_new_customer\\\",\\\"cost_role_text\\\"],\\\"instance_key\\\":\\\"\\\",\\\"is_plus_tagged\\\":0}\",\"explore_eligible_products\":\"\",\"template_key\":\"\",\"bcm_standard_track\":{\"track_param\":{\"bcm_coupon_id\":\"e70261f93cdf660aaca9cb91d0530c1b\"}}},{\"voucher_id\":\"7710603816160397074\",\"voucher_type_id\":\"7696461333931542280\",\"status\":3,\"cost_type\":2,\"cost_role\":2,\"reduction_type\":1,\"claim_user_type\":2,\"use_limit_type\":0,\"claim_time\":1795264857,\"usable_start_time\":1795264857,\"usable_end_time\":1795280400,\"main_order_id\":\"\",\"face_value\":\"\",\"voucher_business_type\":\"0\",\"cost_role_id\":\"2603771\",\"vap_schema_type\":0,\"background\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/ff0876bd979df5b1a9f30e8d8cf0d0c4.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/ff0876bd979df5b1a9f30e8d8cf0d0c4.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580\\u0026t=555f072d\\u0026ps=933b5bde\\u0026shp=fac81ece\\u0026shcp=9b759fb9\\u0026idc=my\\u0026from=4207419086\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/ff0876bd979df5b1a9f30e8d8cf0d0c4.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580\\u0026t=555f072d\\u0026ps=933b5bde\\u0026shp=fac81ece\\u0026shcp=9b759fb9\\u0026idc=my\\u0026from=4207419086\"]},\"title\":\"Shipping coupon\",\"voucher_restriction\":{\"is_limited\":false},\"label_text_list\":[{\"text\":\"New customer\"}],\"labels\":[{\"style\":1,\"text\":\"New customer\",\"label_type\":1,\"label_style_config\":\"{\\\"labelContainer\\\":{\\\"light\\\":{\\\"borderRadius\\\":\\\"2px\\\",\\\"backgroundColor\\\":\\\"rgba(0, 184, 185, 0.06)\\\"},\\\"dark\\\":{\\\"borderRadius\\\":\\\"2px\\\",\\\"backgroundColor\\\":\\\"rgba(0, 184, 185, 0.06)\\\"}},\\\"labelText\\\":{\\\"light\\\":{\\\"fontSize\\\":\\\"10px\\\",\\\"fontWeight\\\":\\\"500\\\",\\\"lineHeight\\\":\\\"130%\\\",\\\"color\\\":\\\"#007B7B\\\"},\\\"dark\\\":{\\\"fontSize\\\":\\\"10px\\\",\\\"fontWeight\\\":\\\"500\\\",\\\"lineHeight\\\":\\\"130%\\\",\\\"color\\\":\\\"#57BABA\\\"}}}\"}],\"claimable_start_time\":1791910800,\"claimable_end_time\":1800032399,\"threshold_info\":{\"threshold_type\":1,\"require_amount\":\"\",\"require_quantity\":0},\"selected\":false,\"promotion_id\":\"\",\"is_best\":false,\"selectable\":true,\"has_multi_count\":false,\"voucher_label_map\":{\"1\":{\"position\":1},\"2\":{\"position\":2,\"voucher_label_list\":[{\"style\":1,\"text\":\"New customer\",\"label_type\":1,\"label_style_config\":\"{\\\"labelContainer\\\":{\\\"light\\\":{\\\"borderRadius\\\":\\\"2px\\\",\\\"backgroundColor\\\":\\\"rgba(0, 184, 185, 0.06)\\\"},\\\"dark\\\":{\\\"borderRadius\\\":\\\"2px\\\",\\\"backgroundColor\\\":\\\"rgba(0, 184, 185, 0.06)\\\"}},\\\"labelText\\\":{\\\"light\\\":{\\\"fontSize\\\":\\\"10px\\\",\\\"fontWeight\\\":\\\"500\\\",\\\"lineHeight\\\":\\\"130%\\\",\\\"color\\\":\\\"#007B7B\\\"},\\\"dark\\\":{\\\"fontSize\\\":\\\"10px\\\",\\\"fontWeight\\\":\\\"500\\\",\\\"lineHeight\\\":\\\"130%\\\",\\\"color\\\":\\\"#57BABA\\\"}}}\"},{\"style\":1,\"text\":\"TikTok Shop coupons\",\"label_type\":100,\"label_style_config\":\"{\\\"labelContainer\\\":{\\\"light\\\":{\\\"borderRadius\\\":\\\"2px\\\",\\\"backgroundColor\\\":\\\"rgba(0, 184, 185, 0.06)\\\"},\\\"dark\\\":{\\\"borderRadius\\\":\\\"2px\\\",\\\"backgroundColor\\\":\\\"rgba(0, 184, 185, 0.06)\\\"}},\\\"labelText\\\":{\\\"light\\\":{\\\"fontSize\\\":\\\"10px\\\",\\\"fontWeight\\\":\\\"500\\\",\\\"lineHeight\\\":\\\"130%\\\",\\\"color\\\":\\\"#007B7B\\\"},\\\"dark\\\":{\\\"fontSize\\\":\\\"10px\\\",\\\"fontWeight\\\":\\\"500\\\",\\\"lineHeight\\\":\\\"130%\\\",\\\"color\\\":\\\"#57BABA\\\"}}}\"}]},\"3\":{\"position\":3},\"4\":{\"position\":4,\"voucher_label_list\":[{\"style\":2,\"image\":{\"height\":60,\"width\":60,\"mimetype\":\"\",\"thumb_uri\":\"\",\"uri\":\"tos-maliva-i-acgf4d7es9-us/shipping_icon_light.png\",\"url_list\":[\"https://p16-oec-va.ibyteimg.com/tos-maliva-i-acgf4d7es9-us/shipping_icon_light.png~tplv-o3syd03w52-origin-png.png?dr=15574\\u0026t=555f072d\\u0026ps=933b5bde\\u0026shp=cde50ccb\\u0026shcp=fac81ece\\u0026idc=my\\u0026from=3454340299\",\"https://p21-oec-va.ibyteimg.com/tos-maliva-i-acgf4d7es9-us/shipping_icon_light.png~tplv-o3syd03w52-origin-png.png?dr=15574\\u0026t=555f072d\\u0026ps=933b5bde\\u0026shp=cde50ccb\\u0026shcp=fac81ece\\u0026idc=my\\u0026from=3454340299\"]},\"label_type\":13,\"label_style_config\":\"{\\\"labelContainer\\\":{\\\"light\\\":{\\\"borderRadius\\\":\\\"2px\\\"},\\\"dark\\\":{\\\"borderRadius\\\":\\\"2px\\\"}},\\\"labelText\\\":{}}\",\"dark_image\":{\"height\":60,\"width\":60,\"mimetype\":\"\",\"thumb_uri\":\"\",\"uri\":\"tos-maliva-i-acgf4d7es9-us/shipping_icon_dark.png\",\"url_list\":[\"https://p16-oec-va.ibyteimg.com/tos-maliva-i-acgf4d7es9-us/shipping_icon_dark.png~tplv-o3syd03w52-origin-png.png?dr=15574\\u0026t=555f072d\\u0026ps=933b5bde\\u0026shp=cde50ccb\\u0026shcp=fac81ece\\u0026idc=my\\u0026from=3454340299\",\"https://p21-oec-va.ibyteimg.com/tos-maliva-i-acgf4d7es9-us/shipping_icon_dark.png~tplv-o3syd03w52-origin-png.png?dr=15574\\u0026t=555f072d\\u0026ps=933b5bde\\u0026shp=cde50ccb\\u0026shcp=fac81ece\\u0026idc=my\\u0026from=3454340299\"]}},{\"style\":1,\"text\":\"Shipping\",\"label_type\":16,\"label_style_config\":\"{\\\"labelContainer\\\":{\\\"light\\\":{\\\"borderRadius\\\":\\\"2px\\\",\\\"backgroundColor\\\":\\\"rgba(0, 184, 185, 0.06)\\\"},\\\"dark\\\":{\\\"borderRadius\\\":\\\"2px\\\",\\\"backgroundColor\\\":\\\"rgba(0, 184, 185, 0.06)\\\"}},\\\"labelText\\\":{\\\"light\\\":{\\\"fontSize\\\":\\\"10px\\\",\\\"fontWeight\\\":\\\"500\\\",\\\"lineHeight\\\":\\\"130%\\\",\\\"color\\\":\\\"#007B7B\\\"},\\\"dark\\\":{\\\"fontSize\\\":\\\"10px\\\",\\\"fontWeight\\\":\\\"500\\\",\\\"lineHeight\\\":\\\"130%\\\",\\\"color\\\":\\\"#57BABA\\\"}}}\"}]}},\"status_text\":\"Claimed\",\"cost_role_text\":\"TikTok Shop coupons\",\"discount_text\":\"Rp30rb off shipping, No minimum spend\",\"threshold_text\":\"No minimum spend\",\"use_limit_text\":\"On eligible products\",\"orientation_text\":\"New customer\",\"odp_schema\":\"\",\"scope_text\":\"New customer\",\"exclusions_text\":\"\",\"currency_symbol\":\"Rp\",\"button_text\":\"\",\"valid_time_text\":\"Valid from 11/21/2026 - 11/21/2026\",\"vap_schema\":\"\",\"valid_time_text_style\":0,\"claim_limit_text\":\"\",\"shop_name_text\":\"Platform\",\"discount_view\":[{\"discount_text\":\"Rp30rb off shipping, No minimum spend\"}],\"residual_quantity_text\":\"\",\"used_count\":0,\"total_count\":0,\"claimed_count\":0,\"residual_quantity_text_style\":0,\"unusable_reason_text\":\"\",\"button_state\":0,\"shop_schema\":\"\",\"discount_limit\":\"\",\"discount_limit_text\":\"\",\"ladder_info\":[{\"regions\":\"\",\"ladder_info_list\":[{\"face_value\":\"30000\",\"required_amount\":\"\"}]}],\"applicable_shipping_text\":\"Instant\",\"usable_reminder_text\":\"\",\"live_pill_text\":\"\",\"live_pill_icon\":{},\"shipping_discount_text\":\"Rp30rb off\",\"shop_photo\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584\\u0026t=555f072d\\u0026ps=933b5bde\\u0026shp=fac81ece\\u0026shcp=9b759fb9\\u0026idc=my\\u0026from=4207419086\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584\\u0026t=555f072d\\u0026ps=933b5bde\\u0026shp=fac81ece\\u0026shcp=9b759fb9\\u0026idc=my\\u0026from=4207419086\"]},\"voucher_display_type\":1,\"tc_lines\":[{\"key\":\"Terms and conditions\",\"value\":\"ec_shop_coupon_cell_tc_tcdetail_content\",\"type\":9,\"item_key\":\"\",\"link\":\"\",\"is_from_tc_data\":true}],\"user_group_text\":\"\",\"cost_type_raw_text\":\"\",\"benefit_text\":\"\",\"discount_limit_rich_text\":\"\",\"da_info\":\"{\\\"coupon_type\\\":\\\"0\\\",\\\"coupon_name\\\":\\\"30000\\\",\\\"threshold_amount\\\":null,\\\"coupon_type_info\\\":\\\"{\\\\\\\"cost_role\\\\\\\":\\\\\\\"platform\\\\\\\",\\\\\\\"business_type\\\\\\\":\\\\\\\"free_shipping\\\\\\\",\\\\\\\"user_type\\\\\\\":\\\\\\\"platform_new_user\\\\\\\",\\\\\\\"channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"task_type\\\\\\\":\\\\\\\"no\\\\\\\",\\\\\\\"use_channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"extra_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"coupon_enhance_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"logistics_services\\\\\\\":\\\\\\\"\\\\\\\"}\\\",\\\"coupon_cost_role\\\":\\\"platform\\\",\\\"coupon_style\\\":\\\"normal\\\",\\\"shop_id\\\":\\\"\\\",\\\"available_limit\\\":\\\"\\\",\\\"coupon_id\\\":\\\"7710603816160397074\\\",\\\"coupon_type_id\\\":\\\"7696461333931542280\\\",\\\"task_type\\\":\\\"no\\\",\\\"residual_claim_quantity\\\":\\\"21953667\\\",\\\"is_coupon_usable\\\":1,\\\"unusable_reason_type\\\":\\\"\\\",\\\"is_from_cashback\\\":0,\\\"promotion_label_level\\\":\\\"\\\",\\\"promotion_code\\\":\\\"\\\",\\\"dmp_set_id\\\":\\\"no\\\",\\\"product_scope\\\":1,\\\"rights_cnt\\\":0,\\\"rights_content\\\":\\\"\\\",\\\"source_key\\\":\\\"\\\",\\\"template_key\\\":\\\"algorithm_shipping_voucher\\\",\\\"coupon_enhance_info\\\":\\\"\\\",\\\"promotion_container_type\\\":\\\"free_shipping_coupons\\\",\\\"coupon_amount_value\\\":\\\"30000\\\",\\\"coupon_threshold_value\\\":\\\"0\\\",\\\"valid_time_start\\\":0,\\\"valid_time_end\\\":0,\\\"benefit_type\\\":\\\"\\\",\\\"is_plus_tag\\\":0,\\\"coupon_deduction_value\\\":\\\"\\\",\\\"coupon_logo_type\\\":[\\\"shipping_icon\\\",\\\"shipping_coupon\\\",\\\"platform_new_customer\\\",\\\"cost_role_text\\\"],\\\"instance_key\\\":\\\"\\\",\\\"is_plus_tagged\\\":0}\",\"explore_eligible_products\":\"\",\"template_key\":\"algorithm_shipping_voucher\",\"bcm_standard_track\":{\"track_param\":{\"bcm_coupon_id\":\"6524f0dbbffd96b264cb5004e52fd3bd\"}}}],\"tc_data\":{\"ec_shop_coupon_cell_tc_tcdetail_content\":\"These coupon terms (the âCoupon Termsâ) set out the terms and conditions that apply to any limited time coupon promotions offered by TikTok for eligible user purchases on TikTok Shop on the TikTok platform and any coupons related to returns and/or shipping (collectively, the âTikTok Shop Couponâ). The TikTok entity offering the TikTok Shop Coupons to you is BD TikTok USA LLC (\\\"we\\\" / \\\"TikTok\\\"). We may make changes to these Coupon Terms. The âLast Updatedâ date above indicates when these Coupon Terms were last changed. If we make future changes, we may provide you with notice of such changes, such as by sending an email, providing a notice through our TikTok Shop (or our other services), or updating the date at the top of these Coupon Terms. Unless we say otherwise in our notice, the amended Coupon Terms will be effective immediately, and your use of any TikTok Shop Coupons after we provide such notice will confirm your acceptance of the changes. Any such changes will not apply to any dispute between you and TikTok arising prior to the date on which we posted the amended Coupon Terms, or otherwise notified you of such changes. \\n1. Additional terms and conditions (including but not limited to the TikTok Shop Coupon validity period, value, availability, applicability, and eligibility criteria) will accompany and apply to any TikTok Shop Coupons made available to you (âAdditional Termsâ). In case of any irreconcilable conflict between the Additional Terms and these Coupon Terms, the Additional Terms will prevail. \\n2. TikTok does not guarantee that you will receive any TikTok Shop Coupons. You must satisfy the Additional Terms communicated to you in order to receive TikTok Shop Coupons. \\n3. TikTok Shop Coupons can only be used for purchases of eligible products on TikTok Shop, subject to the availability of stock of such eligible products and the terms and exclusions set forth in these Coupon Terms or the Additional Terms made available to you. \\n4. TikTok Shop Coupons can only be used on TikTok Shop and may not be used on any third-party websites or apps. \\n5. To use any TikTok Shop Coupon, you must have an account on the TikTok platform, be offered the TikTok Shop Coupon by TikTok, and be eligible to make a purchase on TikTok Shop in accordance with TikTok Customer Policy. To the extent not already applied to any eligible product(s) in your cart, you must apply the TikTok Shop Coupon during the applicable promotion period specified in the Additional Terms to the eligible product(s) in the purchase cart and follow any relevant instructions provided to you. \\n6. Each TikTok Shop Coupon may only be redeemed once against one order of eligible product(s) on TikTok Shop. \\n7. We may limit the total number of TikTok Shop Coupons (including âShipping Couponsâ), Seller Coupons (defined below) and other promotional discounts that may be applied to a single product. \\n8. If you placed an order from TikTok Shop using a âShipping Couponâ and applied for a refund after the order was shipped, then you will not be able to use that âShipping Couponâ again or redeem it for cash, credit or any other form of compensation. Otherwise, if you request a refund for an order from TikTok Shop to which you applied a TikTok Shop Coupon, then (i) the TikTok Shop Coupon discount will be subtracted from the refund you receive, and (ii) you may re-use that TikTok Shop Coupon, subject to these Coupon Terms and any Additional Terms, and (iii) for coupons applicable only to a specific item, the coupon cannot be reissued or reused in the event of a partial return or refund. The coupon will only be eligible for reuse if the entire order containing the specific item is returned and fully refunded.\\n9. If a TikTok Shop Coupon is granted to you (or you are entitled to a TikTok Shop Coupon) as a result of a previous order you have placed, and this previous order is refunded or otherwise canceled for any reason, then the TikTok Shop Coupon granted to you will become void and invalid (and you will no longer be entitled to use such TikTok Shop Coupon). \\n10. TikTok Shop Coupons are non-transferable and non-exchangeable and may not be redeemed for cash, credit or any other form of compensation. \\n11. If any TikTok Shop Coupons, or the grant of any TikTok Shop Coupons, are prohibited in the jurisdiction in which you are based, such TikTok Shop Coupons will be void. \\n12. You will be responsible for the payment of any applicable taxes related to your receipt or use of any TikTok Shop Coupons. TikTok will have no liability to you for any such taxes. \\n13. Sellers on TikTok Shop may offer their own Coupons to you, as notified and indicated on the coupons to you by the relevant seller (âSeller Couponsâ). Your use of a Seller Coupon is between you and the relevant seller and that seller will be solely responsible for that Seller Coupon. To the extent permitted under applicable law in your jurisdiction, a seller may withdraw or cancel Seller Coupons and, in such circumstances, that seller will be solely responsible and liable for any such withdrawal or cancellation. You and the seller are responsible for resolving any dispute in relation to your use of Seller Coupons between you and sellers. TikTok may facilitate communications between you and sellers, but TikTok is not a party to any such dispute and has no obligation to participate in the discussions or resolution for such dispute. \\n14. TikTok Shop Coupons may be used in conjunction with Seller Coupons, subject to Section 7 of these Coupon Terms and any applicable Additional Terms. If you are entitled to use a Seller Coupon and TikTok Shop coupon for the same product, then you will only be entitled to use the TikTok Shop Coupon after you have already applied and benefited from any price reduction offered by the Seller Coupon on that product. \\n15. If an order from TikTok Shop that you applied a Seller Coupon to is refunded then (i) the Seller Coupon discount will be subtracted from the refund you receive, and (ii) you may be able to re-use that Seller Coupon, subject to rules for the Seller Coupon as set up by the sellers. \\n16. TikTok may withdraw or cancel any TikTok Shop Coupon granted to you, or withhold any TikTok Shop Coupon you may otherwise be entitled to receive, in its reasonable discretion, including if TikTok detects any activities conducted by you in material violation of TikTokâs applicable terms and policies (for example, fraud or illegal activity). \\n17. These Coupon Terms are governed in accordance with, and all disputes arising out of or in connection with these Coupon Terms will be subject to the applicable âGoverning Law and Jurisdictionâ provisions of the TikTok Terms of Service. \\n18. You can contact TikTok by emailing e-commerce@tiktok.com or reaching out to our customer service if you have any questions connected to these Coupon Terms or a TikTok Shop Coupon. Please contact the relevant seller regarding any questions connected to Seller Coupons.\"},\"has_more\":false,\"voucher_page_version\":1,\"voucher_channel_quantity_map\":{\"1\":2,\"2\":1,\"3\":1,\"4\":0},\"voucher_style_ab_version_list\":[1,4,12],\"show_coupon_center\":true,\"show_recommend_area\":true}}"
+  },
+  "redirectURL": "",
+  "headersSize": 1313,
+  "bodySize": 4892,
+  "_status": "completed",
+  "_startTimestamp": 1796008760472114,
+  "_endTimestamp": 1796008760472799
+ },
+ "cache": {},
+ "timings": {
+  "send": -1,
+  "wait": -1,
+  "receive": -1
+ },
+ "serverIPAddress": "34.36.71.42",
+ "connection": "8232",
+ "comment": "",
+ "_id": 4939,
+ "_uid": "829ae2ef-bb82-4926-9baf-906009d263bb",
+ "_cid": 8232,
+ "_ctime": 1796008060504,
+ "_sid": 381,
+ "_stime": 1796008760296,
+ "_serverAddress": "34.36.71.42",
+ "_serverAddressFamily": 0,
+ "_serverPort": 443,
+ "_clientAddress": "192.168.1.13",
+ "_clientAddressFamily": 0,
+ "_clientPort": 40453
+}

@@ -1,0 +1,613 @@
+{
+ "startedDateTime": "2026-11-30T03:17:41.857Z",
+ "time": 353,
+ "request": {
+  "method": "POST",
+  "url": "https://oec22-normal-alisg.tokopediax.com/api/v1/promotion/voucher/claim?device_platform=android&os=android&ssmix=a&_rticket=1796008663359&channel=googleplay&aid=1233&app_name=musical_ly&version_code=480002&version_name=48.0.2&manifest_version_code=2024800020&update_version_code=2024800020&ab_version=48.0.2&resolution=1080*2122&dpi=460&device_type=Redmi%20Note%207&device_brand=Xiaomi&language=en&os_api=29&os_version=10&ac=wifi&is_pad=0&current_region=ID&app_type=normal&sys_region=US&last_install_time=1794439807&timezone_name=GMT&residence=ID&app_language=en&timezone_offset=0&host_abi=arm64-v8a&locale=en&ac2=wifi5g&uoo=0&op_region=ID&build_number=48.0.2&region=US&ts=1796008662&iid=7713795597757204242&device_id=7707058164441630216",
+  "httpVersion": "HTTP/2.0",
+  "cookies": [
+   {
+    "name": "uid_tt",
+    "value": "a4646919dd932163fa74b5c4a47151e3365272706444de6a328fd98bc196ef87"
+   },
+   {
+    "name": "uid_tt_ss",
+    "value": "a4646919dd932163fa74b5c4a47151e3365272706444de6a328fd98bc196ef87"
+   },
+   {
+    "name": "sid_tt",
+    "value": "6bd6d9c85a6d6bb5bb36457cfba1e692"
+   },
+   {
+    "name": "sessionid",
+    "value": "6bd6d9c85a6d6bb5bb36457cfba1e692"
+   },
+   {
+    "name": "sessionid_ss",
+    "value": "6bd6d9c85a6d6bb5bb36457cfba1e692"
+   },
+   {
+    "name": "store-idc",
+    "value": "alisg"
+   },
+   {
+    "name": "store-country-code",
+    "value": "id"
+   },
+   {
+    "name": "store-country-code-src",
+    "value": "uid"
+   },
+   {
+    "name": "tt-target-idc",
+    "value": "alisg"
+   },
+   {
+    "name": "sid_guard",
+    "value": "6bd6d9c85a6d6bb5bb36457cfba1e692%7C1796008024%7C13983918%7CMon%2C+10-May-2027+23%3A32%3A22+GMT"
+   },
+   {
+    "name": "tt_session_tlb_tag",
+    "value": "sttt%7C3%7Ca9bZyFpta7W7NkV8-6Hmkv_________FaDEZjrKogotqbRb0biw0uMvNRYQzaZnZJoByLmMF76k%3D"
+   },
+   {
+    "name": "install_id",
+    "value": "7713795597757204242"
+   },
+   {
+    "name": "ttreq",
+    "value": "1$6ce7aedc26176a84428db6abf338630c980311c4"
+   },
+   {
+    "name": "passport_csrf_token",
+    "value": "c5e4963cca31335cd94808b00203f4ce"
+   },
+   {
+    "name": "passport_csrf_token_default",
+    "value": "c5e4963cca31335cd94808b00203f4ce"
+   },
+   {
+    "name": "odin_tt",
+    "value": "1be00b032def14ee466e5d99e451ef756427025c9670bc564b8c01bbfd33f2323be7babcaa8d03a002ace412908d8756e1025d6702b31f31bc792143df07addbdc6bdce94b11208388b22c1107f53665"
+   },
+   {
+    "name": "BUYER_TOKEN",
+    "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJVc2VySWQiOjc3MDcwNjAxNTYzNjI5MzMyNjYsIk9lY1VpZCI6NzQ5NTAzNjQxMDYyODgzNDkxMiwiUGlnZW9uVWlkIjo3NzEzNzk2MzExNzM2MjM5OTI0LCJleHAiOjE3OTYwOTQ1NjgsIm5iZiI6MTc5NjAwNzE2OH0.HSWWw40NxAtt9JBtZ4Evfpj7yXZYeRUufvbmjQr8eX8"
+   },
+   {
+    "name": "store-country-sign",
+    "value": "MEIEDABzyHrGmCW9nTYAfgQgCxD_rp1xe69KQZt4DL_VPmmiPLFLRPkudjON5xyPfX8EEB__cTfbVBELJYS59Acjw5I"
+   },
+   {
+    "name": "msToken",
+    "value": "5O2vFCPbFS-qmmLvciN3rus0X1issUycPY8bzdrQ-vmUkzPkOSPV8WNvhxuC5onBdm47SOZ3eC5RQNSLp4VpNxgqvbOQCisIDTRAVUYNXxI="
+   },
+   {
+    "name": "user_oec_info",
+    "value": "0a5343e1de003f51b3b315562789078ef7426a18190dc79eb74bdfe338be0bfa4916fccb3071240cc169cbcd8399c52d65a04eac5cafb6bd72b906505ae8b274b6367f02a443e1f0ae2faebda7664657da00bd2a6a1a490a3c00000000000000000000513309ded06422c276776ab67005e3f2fc15815c783e0ecb95e0410c80422d1b3dee63509f19f2435e7a22e1bf971e649bcd10b9fea20e1886d2f6f20d22010490a17070"
+   }
+  ],
+  "headers": [
+   {
+    "name": ":method",
+    "value": "POST"
+   },
+   {
+    "name": ":authority",
+    "value": "oec22-normal-alisg.tokopediax.com"
+   },
+   {
+    "name": ":path",
+    "value": "/api/v1/promotion/voucher/claim?device_platform=android&os=android&ssmix=a&_rticket=1796008663359&channel=googleplay&aid=1233&app_name=musical_ly&version_code=480002&version_name=48.0.2&manifest_version_code=2024800020&update_version_code=2024800020&ab_version=48.0.2&resolution=1080*2122&dpi=460&device_type=Redmi%20Note%207&device_brand=Xiaomi&language=en&os_api=29&os_version=10&ac=wifi&is_pad=0&current_region=ID&app_type=normal&sys_region=US&last_install_time=1794439807&timezone_name=GMT&residence=ID&app_language=en&timezone_offset=0&host_abi=arm64-v8a&locale=en&ac2=wifi5g&uoo=0&op_region=ID&build_number=48.0.2&region=US&ts=1796008662&iid=7713795597757204242&device_id=7707058164441630216"
+   },
+   {
+    "name": ":scheme",
+    "value": "https"
+   },
+   {
+    "name": "content-length",
+    "value": "1082"
+   },
+   {
+    "name": "cookie",
+    "value": "uid_tt=a4646919dd932163fa74b5c4a47151e3365272706444de6a328fd98bc196ef87"
+   },
+   {
+    "name": "cookie",
+    "value": "uid_tt_ss=a4646919dd932163fa74b5c4a47151e3365272706444de6a328fd98bc196ef87"
+   },
+   {
+    "name": "cookie",
+    "value": "sid_tt=6bd6d9c85a6d6bb5bb36457cfba1e692"
+   },
+   {
+    "name": "cookie",
+    "value": "sessionid=6bd6d9c85a6d6bb5bb36457cfba1e692"
+   },
+   {
+    "name": "cookie",
+    "value": "sessionid_ss=6bd6d9c85a6d6bb5bb36457cfba1e692"
+   },
+   {
+    "name": "cookie",
+    "value": "store-idc=alisg"
+   },
+   {
+    "name": "cookie",
+    "value": "store-country-code=id"
+   },
+   {
+    "name": "cookie",
+    "value": "store-country-code-src=uid"
+   },
+   {
+    "name": "cookie",
+    "value": "tt-target-idc=alisg"
+   },
+   {
+    "name": "cookie",
+    "value": "sid_guard=6bd6d9c85a6d6bb5bb36457cfba1e692%7C1796008024%7C13983918%7CMon%2C+10-May-2027+23%3A32%3A22+GMT"
+   },
+   {
+    "name": "cookie",
+    "value": "tt_session_tlb_tag=sttt%7C3%7Ca9bZyFpta7W7NkV8-6Hmkv_________FaDEZjrKogotqbRb0biw0uMvNRYQzaZnZJoByLmMF76k%3D"
+   },
+   {
+    "name": "cookie",
+    "value": "install_id=7713795597757204242"
+   },
+   {
+    "name": "cookie",
+    "value": "ttreq=1$6ce7aedc26176a84428db6abf338630c980311c4"
+   },
+   {
+    "name": "cookie",
+    "value": "passport_csrf_token=c5e4963cca31335cd94808b00203f4ce"
+   },
+   {
+    "name": "cookie",
+    "value": "passport_csrf_token_default=c5e4963cca31335cd94808b00203f4ce"
+   },
+   {
+    "name": "cookie",
+    "value": "odin_tt=1be00b032def14ee466e5d99e451ef756427025c9670bc564b8c01bbfd33f2323be7babcaa8d03a002ace412908d8756e1025d6702b31f31bc792143df07addbdc6bdce94b11208388b22c1107f53665"
+   },
+   {
+    "name": "cookie",
+    "value": "BUYER_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJVc2VySWQiOjc3MDcwNjAxNTYzNjI5MzMyNjYsIk9lY1VpZCI6NzQ5NTAzNjQxMDYyODgzNDkxMiwiUGlnZW9uVWlkIjo3NzEzNzk2MzExNzM2MjM5OTI0LCJleHAiOjE3OTYwOTQ1NjgsIm5iZiI6MTc5NjAwNzE2OH0.HSWWw40NxAtt9JBtZ4Evfpj7yXZYeRUufvbmjQr8eX8"
+   },
+   {
+    "name": "cookie",
+    "value": "store-country-sign=MEIEDABzyHrGmCW9nTYAfgQgCxD_rp1xe69KQZt4DL_VPmmiPLFLRPkudjON5xyPfX8EEB__cTfbVBELJYS59Acjw5I"
+   },
+   {
+    "name": "cookie",
+    "value": "msToken=5O2vFCPbFS-qmmLvciN3rus0X1issUycPY8bzdrQ-vmUkzPkOSPV8WNvhxuC5onBdm47SOZ3eC5RQNSLp4VpNxgqvbOQCisIDTRAVUYNXxI="
+   },
+   {
+    "name": "cookie",
+    "value": "user_oec_info=0a5343e1de003f51b3b315562789078ef7426a18190dc79eb74bdfe338be0bfa4916fccb3071240cc169cbcd8399c52d65a04eac5cafb6bd72b906505ae8b274b6367f02a443e1f0ae2faebda7664657da00bd2a6a1a490a3c00000000000000000000513309ded06422c276776ab67005e3f2fc15815c783e0ecb95e0410c80422d1b3dee63509f19f2435e7a22e1bf971e649bcd10b9fea20e1886d2f6f20d22010490a17070"
+   },
+   {
+    "name": "x-bd-kmsv",
+    "value": "0"
+   },
+   {
+    "name": "x-ss-req-ticket",
+    "value": "1796008663363"
+   },
+   {
+    "name": "x-tt-pba-encode",
+    "value": "4020"
+   },
+   {
+    "name": "x-tt-referer",
+    "value": "https://lf16-gecko-source.tiktokcdn.com/obj/byte-gurd-source-sg/tiktok/fe/live/tiktok_ecom_hybrid_mall/sea_operation_ttml/sea_operation_ttml/template.sea.js"
+   },
+   {
+    "name": "sdk-version",
+    "value": "2"
+   },
+   {
+    "name": "x-tt-token",
+    "value": "036bd6d9c85a6d6bb5bb36457cfba1e692010c9fa91aca2fb6abf27257c423650621a846a74aac2f756f7aafc7b65126ada0acc2088fa24266056cce150f2755fbc896015e5c7f382f76b08647b8006bcc6d64b6d9a9a27758027685bfeec5deb056d--0a4e0a202955f1835343b524c34d32160142c725fe9e0689d7a5cca0dccfd2ea735a78d71220a4b37e9064366e60581f781dcdbf9f19e2efa079e0c38f2f7232e8b64853f1eb1801220674696b746f6b-3.0.1"
+   },
+   {
+    "name": "passport-sdk-version",
+    "value": "1"
+   },
+   {
+    "name": "oec-cs-si-a",
+    "value": "2"
+   },
+   {
+    "name": "oec-cs-sdk-version",
+    "value": "v10.03.05.01-bugfix-ov-android_V34"
+   },
+   {
+    "name": "oec-cs-si-b",
+    "value": "1"
+   },
+   {
+    "name": "oec-cs-egl",
+    "value": "j8AE,Gj,889.k8.l8G9DFC88ECC9,,9G8HjAAEDCGj8AE,.kDDBC;.l8_4988B8G,,FBG8Hj9AB;GjAAEDC.k8.l8GEB9G8HjD;AFGj9AB;.kB9FB.l8,D,_q8GFF8G8HjCCC9GjD;AF.k8;8,.lFE98_q9,GBA,AG8Hj9ADEGjCCC9.k;,BC.lBD88GAAECG9HjCCC9GjD;AF.k8;8,.lFE98_q9,GF;EAG8HjA9FDGjCCC9.k;B,BF.l,CEEG9,FF8G8Hj,DCEGjA9FD.kECEA.l8CCCG9A8CFFG8HjDB,DGj,DCE.kAE88,.l;EF9FG;B8BBG8H"
+   },
+   {
+    "name": "oec-vc-sdk-version",
+    "value": "3.2.4.i18n"
+   },
+   {
+    "name": "rpc-persist-pns-region-1",
+    "value": "ID|1643084|1642668"
+   },
+   {
+    "name": "rpc-persist-pns-region-2",
+    "value": "ID|1643084|1642668"
+   },
+   {
+    "name": "rpc-persist-pns-region-3",
+    "value": "ID|1643084|1642668"
+   },
+   {
+    "name": "x-vc-bdturing-sdk-version",
+    "value": "2.4.4.i18n"
+   },
+   {
+    "name": "x-tt-request-tag",
+    "value": "n=0;nr=111;bg=0;s=-1;p=0"
+   },
+   {
+    "name": "content-type",
+    "value": "application/json"
+   },
+   {
+    "name": "x-ss-stub",
+    "value": "13F84C5A318A44E4B765EFBAFC54E269"
+   },
+   {
+    "name": "x-tt-store-region",
+    "value": "id"
+   },
+   {
+    "name": "x-tt-store-region-src",
+    "value": "uid"
+   },
+   {
+    "name": "rpc-persist-pyxis-policy-v-tnc",
+    "value": "1"
+   },
+   {
+    "name": "x-ss-dp",
+    "value": "1233"
+   },
+   {
+    "name": "x-tt-trace-id",
+    "value": "00-2a755af4106af4f8911ad146088f04d1-2a755af4106af4f8-01"
+   },
+   {
+    "name": "user-agent",
+    "value": "com.zhiliaoapp.musically/2024800020 (Linux; U; Android 10; en; Redmi Note 7; Build/QKQ1.190910.002; Cronet/TTNetVersion:61c46069 2026-11-11 QuicVersion:11b0c8c6 2026-10-27)"
+   },
+   {
+    "name": "accept-encoding",
+    "value": "gzip, deflate, br"
+   },
+   {
+    "name": "x-argus",
+    "value": "B7CZXFwasgFZDY+oDefdo59w8rAflI2Tr7ldhLCCJpH7cCZIX1rLfTBAzdrjY6bqlZ3nTcmHRvnHGdlkOxJQSoSiGRztZc47cH0ye7bBUgrLS4+fylaPfoYYMO5qthBy4EvbMeRqx0XKx1x5XHxHtGcCRzT698ZJJqlPt+I/M2etlnZIp9QgGoopfcQfd4hNy+abwQ/krv5VnoOzyU+fmL8VAePfV9lsp6fIyM69wPPuLDu0vrjwtjN9HH8lro8VVTs+Mcg4RIEiuf6MGPXFbEGupxr8R02LLE0ZwlUu/VGEXP2ZW7k+kCFjWT92bqLaYASGyIUTejE8Pqlt2PVJ88r4K2NLxoAkG+4FVMALp3FbASmd7j30wjYdmPwq9FP2IGu9ksHJ+d/f7eUU4McbNZRXdoTgyejXBnC2zNpDCA8pq23CFrd4L1jE46/nNTwA6Lt9wjaewYNI4sCZ5hYWsAx7QFqcBWLad6gvD4FgUb3ww1qQV3MryeExfDbuILuXRoSPie3thqUOEzWYJdNmmzThH0JSsToDd/KLP2GOER76cOlEVukB/YYYwn27KVIaxFSepOoFKjt1SBVuGyrHLBJy+7kj2CxszDDeEAsGTIBpFhHW7fG5MVMEvBQi1JhcgYxa8W2VQtbT8IzZluZ21R93ysrDmmwb/YT0q3YmvwqNyphX6Pqn7G2+jcUI0otgDakpe4QdGZW1lQlc3UCp/tyJBLxxcsFPnxFkUCMX2QX7ZDwIJtDEbWMGdJ0MfkTVW92womFu2uemUE2EUMEGpg1b"
+   },
+   {
+    "name": "x-gorgon",
+    "value": "8404c0ea1000635d80fb44b8af131213da06a31afeb0d0400117"
+   },
+   {
+    "name": "x-khronos",
+    "value": "1796008663"
+   },
+   {
+    "name": "x-ladon",
+    "value": "9fqjanSloFqeGwDAynspTogZqOsH4X1yk2OFgdu4rSKaefTB"
+   },
+   {
+    "name": "o-bruc-ntid",
+    "value": "q+8BAwEABA8AAQAAALVLpp7UAAABR+5uXZ5ghRHNIooZza30y59OZCfYq/QGB2oSSelOMPgvpspUugsK21kYIkibLAFncpfgdMOvDqhnyf9GPEuqaV1Ur/i+LpBKK0/0soTz0ru/73hGEMRcz+XKPPXF4E0W4zUyU0phZW9ZGLrbj3L0N/h/1ljdbKEELQGrYwW4gVuUKLbHTqLxCr+dbzjzETq+QHyuIsMcze97YonGE1y0L/unFGScbQoixpdwuti7RXA6lPOiSEjx16345/UKhDLSRUEXN3e+E4xS/zwxBXg1nYy5Fwa+e4nrPtWihSHfdcMsNs3uNdgpATXm0Z7d1WDSRtPy8P5dLzIxLfyMAsOLLt56LhMJChYYPbcwrJyluZ3k9LxwZrkhclV9G10XaS9qtbAIjXU8ExcIxJrAsqQqqAwl2oxC7EyOGaL/WQ71/TqgPAWG+oQKw7QjU08="
+   },
+   {
+    "name": "x-tts-csid",
+    "value": "yNkBAwIACTMACQcdRU0AAAC1AAABV4AcyOaIsq99hWJ+rj/AEfmZN2mc25lAyWSbb/NRxGll+De26LHnLiwIoa5SlKayaCppRCA8HIFlvcTEySW8QONMIXriedLIQCXfcHmmX8LA++2ptz0nEH2/SeP5Q6RlHX4IjPBK1BBcxySMNrqshV55c0Hnfo1kmeHQycD+ApaTR0dtyOIp0HoMXTkSPW3lIMRfBpB1B+Gv9vawxIp/74gGY8aUbR/2sznijGNnvfM1cwPeEz1R38p5QM69RTAQr9lefu4UiiGu7EhpySMBCVNxfi8QnAroHXwF45OiKshGV2PFKl2bTO9LrBpQh4949nZjMcTgBnPNbdLtiFbSjI+/PYclXmT3ZPrHijX2kpADt7BVvwFeKSOBBQoJ4lrYz/AXxc1TN1cW0r3jMxVy4RB0YRZii2yCp7q2F6MO02nXP70USgns7i3VRW9Dg4CHuSaEc5uXRmqmUrDn"
+   }
+  ],
+  "queryString": [
+   {
+    "name": "device_platform",
+    "value": "android"
+   },
+   {
+    "name": "os",
+    "value": "android"
+   },
+   {
+    "name": "ssmix",
+    "value": "a"
+   },
+   {
+    "name": "_rticket",
+    "value": "1796008663359"
+   },
+   {
+    "name": "channel",
+    "value": "googleplay"
+   },
+   {
+    "name": "aid",
+    "value": "1233"
+   },
+   {
+    "name": "app_name",
+    "value": "musical_ly"
+   },
+   {
+    "name": "version_code",
+    "value": "480002"
+   },
+   {
+    "name": "version_name",
+    "value": "48.0.2"
+   },
+   {
+    "name": "manifest_version_code",
+    "value": "2024800020"
+   },
+   {
+    "name": "update_version_code",
+    "value": "2024800020"
+   },
+   {
+    "name": "ab_version",
+    "value": "48.0.2"
+   },
+   {
+    "name": "resolution",
+    "value": "1080*2122"
+   },
+   {
+    "name": "dpi",
+    "value": "460"
+   },
+   {
+    "name": "device_type",
+    "value": "Redmi%20Note%207"
+   },
+   {
+    "name": "device_brand",
+    "value": "Xiaomi"
+   },
+   {
+    "name": "language",
+    "value": "en"
+   },
+   {
+    "name": "os_api",
+    "value": "29"
+   },
+   {
+    "name": "os_version",
+    "value": "10"
+   },
+   {
+    "name": "ac",
+    "value": "wifi"
+   },
+   {
+    "name": "is_pad",
+    "value": "0"
+   },
+   {
+    "name": "current_region",
+    "value": "ID"
+   },
+   {
+    "name": "app_type",
+    "value": "normal"
+   },
+   {
+    "name": "sys_region",
+    "value": "US"
+   },
+   {
+    "name": "last_install_time",
+    "value": "1794439807"
+   },
+   {
+    "name": "timezone_name",
+    "value": "GMT"
+   },
+   {
+    "name": "residence",
+    "value": "ID"
+   },
+   {
+    "name": "app_language",
+    "value": "en"
+   },
+   {
+    "name": "timezone_offset",
+    "value": "0"
+   },
+   {
+    "name": "host_abi",
+    "value": "arm64-v8a"
+   },
+   {
+    "name": "locale",
+    "value": "en"
+   },
+   {
+    "name": "ac2",
+    "value": "wifi5g"
+   },
+   {
+    "name": "uoo",
+    "value": "0"
+   },
+   {
+    "name": "op_region",
+    "value": "ID"
+   },
+   {
+    "name": "build_number",
+    "value": "48.0.2"
+   },
+   {
+    "name": "region",
+    "value": "US"
+   },
+   {
+    "name": "ts",
+    "value": "1796008662"
+   },
+   {
+    "name": "iid",
+    "value": "7713795597757204242"
+   },
+   {
+    "name": "device_id",
+    "value": "7707058164441630216"
+   }
+  ],
+  "postData": {
+   "mimeType": "application/json",
+   "text": "{\"voucher_type_ids\":\"7713486999704848129,7713486999705093889,7713224071254001409,7713224071253739265,7713486999705011969,7713486999705028353,7713224071253935873,7713765739290724102,7713224071253952257,7713486999704995585,7713121241800394497,7713121241800296193,7713224071253870337,7713486999704930049,7713486999704946433,7713224071253886721,7713121241800378113,7713121241800279809\",\"traffic_source\":6,\"request_source\":13,\"bcm_coupon_id\":\"d094067d46718c1909620a3682a0f9ec,a0e38457d09ccc7015750cac390b59d6,0705ae90ec68a3db67c3edd12a90b945,45b5cf0016ff87162f72e10f45546ba1,282deed7b9afa14dceb6401db241f141,ed6b368f2ea622fed7d25c86195ab349,fad14088f7d2a63ff0aa578ed3fd597f,c1e3d55e0d5594aa12c2849de60896d4,3afc5f0b1b0e36480524c396b8ac4327,5e864ab2aae00526c6f6862d15060bca,985c7693d171e8ae3d6567db46f8c3c4,d68a4f9cff3d9ac394ce0f888066f830,20ee87c814d8e7b03c45ef483d8d405b,c614de340a09d557cf53f6b03c111add,b1141e528649299fa71eb53b3e36982b,6fb48a2e17f6698f0d4718d289d55dd1,f151083f6b6f6c59552bcd6bb3e55d74,9bdfe676a2240cc16b954a5564cc0c07\",\"claim_type\":3,\"btm\":\"a2270.b0482.c66981.d28853\"}"
+  },
+  "headersSize": 6522,
+  "bodySize": 1082,
+  "_status": "completed",
+  "_startTimestamp": 1796008661857990,
+  "_endTimestamp": 1796008661863043
+ },
+ "response": {
+  "status": 200,
+  "statusText": "",
+  "httpVersion": "HTTP/2.0",
+  "cookies": [
+   {
+    "name": "user_oec_info",
+    "value": "0a5356c939b55c10d2471f5fa96db1bb0753c9c728c448fb882752ee7af57012a47ad2e408ef06a98866b4e3a07a4c08e382c66a1accb5d2470cf81ba7812c26abf6b00807ad8b328420ba848a85b990306ae531d71a490a3c00000000000000000000513309ded06422c276776ab67005e3f2fc15815c783e0ecb95e0410c80422d1b3dee63509f19f2435e7a22e1bf971e649bcd10e3fea20e1886d2f6f20d2201040fc455df"
+   }
+  ],
+  "headers": [
+   {
+    "name": ":status",
+    "value": "200"
+   },
+   {
+    "name": "date",
+    "value": "Mon, 30 Nov 2026 03:17:43 GMT"
+   },
+   {
+    "name": "content-type",
+    "value": "application/json; charset=utf-8"
+   },
+   {
+    "name": "vary",
+    "value": "Accept-Encoding"
+   },
+   {
+    "name": "x-tt-logid",
+    "value": "2026113011174325939B7BBE049C386988"
+   },
+   {
+    "name": "tokopro-toko-login",
+    "value": "0"
+   },
+   {
+    "name": "tt_stable",
+    "value": "1"
+   },
+   {
+    "name": "x-tt-oec-real-idc",
+    "value": "Singapore-Central"
+   },
+   {
+    "name": "set-cookie",
+    "value": "user_oec_info=0a5356c939b55c10d2471f5fa96db1bb0753c9c728c448fb882752ee7af57012a47ad2e408ef06a98866b4e3a07a4c08e382c66a1accb5d2470cf81ba7812c26abf6b00807ad8b328420ba848a85b990306ae531d71a490a3c00000000000000000000513309ded06422c276776ab67005e3f2fc15815c783e0ecb95e0410c80422d1b3dee63509f19f2435e7a22e1bf971e649bcd10e3fea20e1886d2f6f20d2201040fc455df; max-age=31536000; path=/"
+   },
+   {
+    "name": "strict-transport-security",
+    "value": "max-age=31536000; includeSubDomains"
+   },
+   {
+    "name": "access-control-expose-headers",
+    "value": "x-tt-traceflag,x-tt-logid"
+   },
+   {
+    "name": "tt-idc-switch",
+    "value": "10000@20261127052358"
+   },
+   {
+    "name": "server-timing",
+    "value": "inner; dur=283,inner; dur=254"
+   },
+   {
+    "name": "x-tt-trace-host",
+    "value": "011fc9fd571a8d9b3f215583268a28904489fe034ed3890d8412d4b62c4a77e40106d5b26179a828c8b71cc3e2ceeac9e7120b35c192d2efebe2b6bd7080c6e95614ba0cdec86e12b550215556c2e34f4d18b8fd98c9073daba50980fe59e14715"
+   },
+   {
+    "name": "x-tt-trace-tag",
+    "value": "id=22;cdn-cache=miss"
+   },
+   {
+    "name": "x-tt-trace-id",
+    "value": "00-2a755af4106af4f8911ad146088f04d1-2a755af4106af4f8-01"
+   },
+   {
+    "name": "content-encoding",
+    "value": "br"
+   },
+   {
+    "name": "server",
+    "value": "TLB"
+   },
+   {
+    "name": "via",
+    "value": "1.1 google"
+   },
+   {
+    "name": "alt-svc",
+    "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+   }
+  ],
+  "content": {
+   "size": 74574,
+   "mimeType": "application/json",
+   "text": "{\"code\":0,\"message\":\"\",\"data\":{\"succeed_vouchers\":{\"7713224071253886721\":{\"voucher_id\":\"7713798379416176392\",\"voucher_type_id\":\"7713224071253886721\",\"status\":1,\"cost_type\":1,\"cost_role\":3,\"reduction_type\":2,\"claim_user_type\":1,\"use_limit_type\":2,\"claim_time\":1796008663,\"usable_start_time\":1796007600,\"usable_end_time\":1796083200,\"main_order_id\":\"\",\"face_value\":\"17\",\"voucher_business_type\":\"1\",\"cost_role_id\":\"1525653\",\"vap_schema_type\":1,\"background\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"selected\":false,\"promotion_id\":\"\",\"is_best\":false,\"selectable\":true,\"has_multi_count\":false,\"status_text\":\"Claimed\",\"cost_role_text\":\"TikTok Shop coupons\",\"discount_text\":\"17% off\",\"threshold_text\":\"on orders over Rp750rb\",\"use_limit_text\":\"For eligible products.\",\"orientation_text\":\"\",\"odp_schema\":\"\",\"scope_text\":\"\",\"exclusions_text\":\"\",\"currency_symbol\":\"Rp\",\"button_text\":\"Use\",\"valid_time_text\":\"Expires in 21 hours\",\"vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on-splitscreen&voucher_type_id=7713224071253886721&voucher_id=7713798379416176392&biz_code=0&bcm_coupon_id=6fb48a2e17f6698f0d4718d289d55dd1\",\"valid_time_text_style\":1,\"claim_limit_text\":\"\",\"shop_name_text\":\"Platform\",\"residual_quantity_text\":\"\",\"used_count\":0,\"total_count\":0,\"claimed_count\":0,\"residual_quantity_text_style\":0,\"full_vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on&voucher_type_id=7713224071253886721&voucher_id=7713798379416176392&biz_code=0&bcm_coupon_id=6fb48a2e17f6698f0d4718d289d55dd1\",\"unusable_reason_text\":\"\",\"button_state\":0,\"shop_schema\":\"\",\"discount_limit\":\"1000000\",\"discount_limit_text\":\"max Rp1jt off\",\"applicable_shipping_text\":\"\",\"shop_photo\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"voucher_display_type\":1,\"tc_lines\":[{\"key\":\"Terms and conditions\",\"value\":\"ec_shop_coupon_cell_tc_tcdetail_content\",\"type\":9,\"item_key\":\"\",\"link\":\"\",\"is_from_tc_data\":true}],\"da_info\":\"{\\\"is_plus_tag\\\":0,\\\"coupon_style\\\":\\\"normal\\\",\\\"is_from_cashback\\\":0,\\\"dmp_set_id\\\":\\\"un01503583\\\",\\\"source_key\\\":\\\"\\\",\\\"coupon_enhance_info\\\":\\\"\\\",\\\"coupon_amount_value\\\":\\\"1000000\\\",\\\"benefit_type\\\":\\\"\\\",\\\"residual_claim_quantity\\\":\\\"\\\",\\\"coupon_name\\\":\\\"17\\\",\\\"is_coupon_usable\\\":1,\\\"promotion_container_type\\\":\\\"commodity_coupons\\\",\\\"coupon_threshold_value\\\":\\\"750000\\\",\\\"valid_time_end\\\":0,\\\"coupon_deduction_value\\\":\\\"\\\",\\\"is_plus_tagged\\\":0,\\\"coupon_type_info\\\":\\\"{\\\\\\\"cost_role\\\\\\\":\\\\\\\"mixed\\\\\\\",\\\\\\\"business_type\\\\\\\":\\\\\\\"min_spend_discount\\\\\\\",\\\\\\\"user_type\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"task_type\\\\\\\":\\\\\\\"no\\\\\\\",\\\\\\\"use_channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"extra_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"coupon_enhance_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"logistics_services\\\\\\\":\\\\\\\"\\\\\\\"}\\\",\\\"coupon_cost_role\\\":\\\"mixed\\\",\\\"shop_id\\\":\\\"\\\",\\\"coupon_id\\\":\\\"7713798379416176392\\\",\\\"coupon_type_id\\\":\\\"7713224071253886721\\\",\\\"promotion_code\\\":\\\"\\\",\\\"product_scope\\\":0,\\\"rights_cnt\\\":0,\\\"instance_key\\\":\\\"\\\",\\\"unusable_reason_type\\\":\\\"\\\",\\\"promotion_label_level\\\":\\\"\\\",\\\"coupon_logo_type\\\":null,\\\"threshold_amount\\\":\\\"750000\\\",\\\"task_type\\\":\\\"no\\\",\\\"rights_content\\\":\\\"\\\",\\\"coupon_cnt\\\":1,\\\"template_key\\\":\\\"co_funded_product\\\",\\\"valid_time_start\\\":0,\\\"coupon_type\\\":\\\"1\\\",\\\"available_limit\\\":\\\"\\\"}\"},\"7713224071254001409\":{\"voucher_id\":\"7713798402829616904\",\"voucher_type_id\":\"7713224071254001409\",\"status\":1,\"cost_type\":1,\"cost_role\":3,\"reduction_type\":2,\"claim_user_type\":1,\"use_limit_type\":2,\"claim_time\":1796008663,\"usable_start_time\":1796007600,\"usable_end_time\":1796083200,\"main_order_id\":\"\",\"face_value\":\"25\",\"voucher_business_type\":\"1\",\"cost_role_id\":\"1525653\",\"vap_schema_type\":1,\"background\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"selected\":false,\"promotion_id\":\"\",\"is_best\":false,\"selectable\":true,\"has_multi_count\":false,\"status_text\":\"Claimed\",\"cost_role_text\":\"TikTok Shop coupons\",\"discount_text\":\"25% off\",\"threshold_text\":\"on orders over Rp300rb\",\"use_limit_text\":\"For eligible products.\",\"orientation_text\":\"\",\"odp_schema\":\"\",\"scope_text\":\"\",\"exclusions_text\":\"\",\"currency_symbol\":\"Rp\",\"button_text\":\"Use\",\"valid_time_text\":\"Expires in 21 hours\",\"vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on-splitscreen&voucher_type_id=7713224071254001409&voucher_id=7713798402829616904&biz_code=0&bcm_coupon_id=0705ae90ec68a3db67c3edd12a90b945\",\"valid_time_text_style\":1,\"claim_limit_text\":\"\",\"shop_name_text\":\"Platform\",\"residual_quantity_text\":\"\",\"used_count\":0,\"total_count\":0,\"claimed_count\":0,\"residual_quantity_text_style\":0,\"full_vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on&voucher_type_id=7713224071254001409&voucher_id=7713798402829616904&biz_code=0&bcm_coupon_id=0705ae90ec68a3db67c3edd12a90b945\",\"unusable_reason_text\":\"\",\"button_state\":0,\"shop_schema\":\"\",\"discount_limit\":\"300000\",\"discount_limit_text\":\"max Rp300rb off\",\"applicable_shipping_text\":\"\",\"shop_photo\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"voucher_display_type\":1,\"tc_lines\":[{\"key\":\"Terms and conditions\",\"value\":\"ec_shop_coupon_cell_tc_tcdetail_content\",\"type\":9,\"item_key\":\"\",\"link\":\"\",\"is_from_tc_data\":true}],\"da_info\":\"{\\\"coupon_type_info\\\":\\\"{\\\\\\\"cost_role\\\\\\\":\\\\\\\"mixed\\\\\\\",\\\\\\\"business_type\\\\\\\":\\\\\\\"min_spend_discount\\\\\\\",\\\\\\\"user_type\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"task_type\\\\\\\":\\\\\\\"no\\\\\\\",\\\\\\\"use_channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"extra_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"coupon_enhance_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"logistics_services\\\\\\\":\\\\\\\"\\\\\\\"}\\\",\\\"available_limit\\\":\\\"\\\",\\\"task_type\\\":\\\"no\\\",\\\"rights_cnt\\\":0,\\\"is_plus_tag\\\":0,\\\"coupon_deduction_value\\\":\\\"\\\",\\\"coupon_type\\\":\\\"1\\\",\\\"coupon_name\\\":\\\"25\\\",\\\"threshold_amount\\\":\\\"300000\\\",\\\"coupon_amount_value\\\":\\\"300000\\\",\\\"benefit_type\\\":\\\"\\\",\\\"is_from_cashback\\\":0,\\\"promotion_code\\\":\\\"\\\",\\\"coupon_id\\\":\\\"7713798402829616904\\\",\\\"unusable_reason_type\\\":\\\"\\\",\\\"template_key\\\":\\\"co_funded_product\\\",\\\"coupon_enhance_info\\\":\\\"\\\",\\\"promotion_container_type\\\":\\\"commodity_coupons\\\",\\\"coupon_cnt\\\":1,\\\"valid_time_start\\\":0,\\\"instance_key\\\":\\\"\\\",\\\"coupon_cost_role\\\":\\\"mixed\\\",\\\"dmp_set_id\\\":\\\"un01503585\\\",\\\"coupon_threshold_value\\\":\\\"300000\\\",\\\"coupon_style\\\":\\\"normal\\\",\\\"shop_id\\\":\\\"\\\",\\\"coupon_type_id\\\":\\\"7713224071254001409\\\",\\\"is_coupon_usable\\\":1,\\\"promotion_label_level\\\":\\\"\\\",\\\"rights_content\\\":\\\"\\\",\\\"valid_time_end\\\":0,\\\"residual_claim_quantity\\\":\\\"\\\",\\\"product_scope\\\":0,\\\"source_key\\\":\\\"\\\",\\\"coupon_logo_type\\\":null,\\\"is_plus_tagged\\\":0}\"},\"7713765739290724102\":{\"voucher_id\":\"7713798382940276498\",\"voucher_type_id\":\"7713765739290724102\",\"status\":1,\"cost_type\":1,\"cost_role\":3,\"reduction_type\":2,\"claim_user_type\":1,\"use_limit_type\":2,\"claim_time\":1796008663,\"usable_start_time\":1795971600,\"usable_end_time\":1796083199,\"main_order_id\":\"\",\"face_value\":\"20\",\"voucher_business_type\":\"1\",\"cost_role_id\":\"1525653\",\"vap_schema_type\":1,\"background\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"selected\":false,\"promotion_id\":\"\",\"is_best\":false,\"selectable\":true,\"has_multi_count\":false,\"status_text\":\"Claimed\",\"cost_role_text\":\"TikTok Shop coupons\",\"discount_text\":\"20% off\",\"threshold_text\":\"on orders over Rp100rb\",\"use_limit_text\":\"For eligible products.\",\"orientation_text\":\"\",\"odp_schema\":\"\",\"scope_text\":\"\",\"exclusions_text\":\"\",\"currency_symbol\":\"Rp\",\"button_text\":\"Use\",\"valid_time_text\":\"Expires in 21 hours\",\"vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on-splitscreen&voucher_type_id=7713765739290724102&voucher_id=7713798382940276498&biz_code=0&bcm_coupon_id=c1e3d55e0d5594aa12c2849de60896d4\",\"valid_time_text_style\":1,\"claim_limit_text\":\"\",\"shop_name_text\":\"Platform\",\"residual_quantity_text\":\"\",\"used_count\":0,\"total_count\":0,\"claimed_count\":0,\"residual_quantity_text_style\":0,\"full_vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on&voucher_type_id=7713765739290724102&voucher_id=7713798382940276498&biz_code=0&bcm_coupon_id=c1e3d55e0d5594aa12c2849de60896d4\",\"unusable_reason_text\":\"\",\"button_state\":0,\"shop_schema\":\"\",\"discount_limit\":\"100000\",\"discount_limit_text\":\"max Rp100rb off\",\"applicable_shipping_text\":\"\",\"shop_photo\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"voucher_display_type\":1,\"tc_lines\":[{\"key\":\"Terms and conditions\",\"value\":\"ec_shop_coupon_cell_tc_tcdetail_content\",\"type\":9,\"item_key\":\"\",\"link\":\"\",\"is_from_tc_data\":true}],\"da_info\":\"{\\\"task_type\\\":\\\"no\\\",\\\"coupon_type\\\":\\\"1\\\",\\\"threshold_amount\\\":\\\"100000\\\",\\\"dmp_set_id\\\":\\\"un01503321\\\",\\\"coupon_id\\\":\\\"7713798382940276498\\\",\\\"valid_time_start\\\":0,\\\"benefit_type\\\":\\\"\\\",\\\"coupon_deduction_value\\\":\\\"\\\",\\\"coupon_type_info\\\":\\\"{\\\\\\\"cost_role\\\\\\\":\\\\\\\"mixed\\\\\\\",\\\\\\\"business_type\\\\\\\":\\\\\\\"min_spend_discount\\\\\\\",\\\\\\\"user_type\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"task_type\\\\\\\":\\\\\\\"no\\\\\\\",\\\\\\\"use_channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"extra_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"coupon_enhance_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"logistics_services\\\\\\\":\\\\\\\"\\\\\\\"}\\\",\\\"promotion_label_level\\\":\\\"\\\",\\\"promotion_code\\\":\\\"\\\",\\\"product_scope\\\":0,\\\"promotion_container_type\\\":\\\"commodity_coupons\\\",\\\"coupon_amount_value\\\":\\\"100000\\\",\\\"is_plus_tag\\\":0,\\\"coupon_logo_type\\\":null,\\\"is_from_cashback\\\":0,\\\"rights_cnt\\\":0,\\\"coupon_threshold_value\\\":\\\"100000\\\",\\\"valid_time_end\\\":0,\\\"is_plus_tagged\\\":0,\\\"coupon_cnt\\\":1,\\\"coupon_cost_role\\\":\\\"mixed\\\",\\\"unusable_reason_type\\\":\\\"\\\",\\\"coupon_name\\\":\\\"20\\\",\\\"coupon_style\\\":\\\"normal\\\",\\\"residual_claim_quantity\\\":\\\"\\\",\\\"coupon_enhance_info\\\":\\\"\\\",\\\"instance_key\\\":\\\"\\\",\\\"shop_id\\\":\\\"\\\",\\\"coupon_type_id\\\":\\\"7713765739290724102\\\",\\\"is_coupon_usable\\\":1,\\\"rights_content\\\":\\\"\\\",\\\"source_key\\\":\\\"\\\",\\\"template_key\\\":\\\"co_funded_product\\\",\\\"available_limit\\\":\\\"\\\"}\"},\"7713121241800296193\":{\"voucher_id\":\"7713798455711860498\",\"voucher_type_id\":\"7713121241800296193\",\"status\":1,\"cost_type\":1,\"cost_role\":3,\"reduction_type\":2,\"claim_user_type\":1,\"use_limit_type\":2,\"claim_time\":1796008663,\"usable_start_time\":1795971600,\"usable_end_time\":1796083200,\"main_order_id\":\"\",\"face_value\":\"20\",\"voucher_business_type\":\"1\",\"cost_role_id\":\"1525653\",\"vap_schema_type\":1,\"background\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"selected\":false,\"promotion_id\":\"\",\"is_best\":false,\"selectable\":true,\"has_multi_count\":false,\"status_text\":\"Claimed\",\"cost_role_text\":\"TikTok Shop coupons\",\"discount_text\":\"20% off\",\"threshold_text\":\"on orders over Rp1jt\",\"use_limit_text\":\"For eligible products.\",\"orientation_text\":\"\",\"odp_schema\":\"\",\"scope_text\":\"\",\"exclusions_text\":\"\",\"currency_symbol\":\"Rp\",\"button_text\":\"Use\",\"valid_time_text\":\"Expires in 21 hours\",\"vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on-splitscreen&voucher_type_id=7713121241800296193&voucher_id=7713798455711860498&biz_code=0&bcm_coupon_id=d68a4f9cff3d9ac394ce0f888066f830\",\"valid_time_text_style\":1,\"claim_limit_text\":\"\",\"shop_name_text\":\"Platform\",\"residual_quantity_text\":\"\",\"used_count\":0,\"total_count\":0,\"claimed_count\":0,\"residual_quantity_text_style\":0,\"full_vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on&voucher_type_id=7713121241800296193&voucher_id=7713798455711860498&biz_code=0&bcm_coupon_id=d68a4f9cff3d9ac394ce0f888066f830\",\"unusable_reason_text\":\"\",\"button_state\":0,\"shop_schema\":\"\",\"discount_limit\":\"1200000\",\"discount_limit_text\":\"max Rp1,2jt off\",\"applicable_shipping_text\":\"\",\"shop_photo\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"voucher_display_type\":1,\"tc_lines\":[{\"key\":\"Terms and conditions\",\"value\":\"ec_shop_coupon_cell_tc_tcdetail_content\",\"type\":9,\"item_key\":\"\",\"link\":\"\",\"is_from_tc_data\":true}],\"da_info\":\"{\\\"coupon_cost_role\\\":\\\"mixed\\\",\\\"is_plus_tag\\\":0,\\\"coupon_cnt\\\":1,\\\"is_coupon_usable\\\":1,\\\"is_from_cashback\\\":0,\\\"rights_content\\\":\\\"\\\",\\\"coupon_enhance_info\\\":\\\"\\\",\\\"instance_key\\\":\\\"\\\",\\\"available_limit\\\":\\\"\\\",\\\"product_scope\\\":0,\\\"rights_cnt\\\":0,\\\"benefit_type\\\":\\\"\\\",\\\"coupon_type\\\":\\\"1\\\",\\\"threshold_amount\\\":\\\"1000000\\\",\\\"coupon_style\\\":\\\"normal\\\",\\\"shop_id\\\":\\\"\\\",\\\"task_type\\\":\\\"no\\\",\\\"promotion_label_level\\\":\\\"\\\",\\\"promotion_code\\\":\\\"\\\",\\\"coupon_name\\\":\\\"20\\\",\\\"coupon_type_id\\\":\\\"7713121241800296193\\\",\\\"unusable_reason_type\\\":\\\"\\\",\\\"dmp_set_id\\\":\\\"un01651910\\\",\\\"coupon_threshold_value\\\":\\\"1000000\\\",\\\"residual_claim_quantity\\\":\\\"\\\",\\\"source_key\\\":\\\"\\\",\\\"template_key\\\":\\\"co_funded_product\\\",\\\"coupon_id\\\":\\\"7713798455711860498\\\",\\\"coupon_amount_value\\\":\\\"1200000\\\",\\\"coupon_logo_type\\\":null,\\\"coupon_type_info\\\":\\\"{\\\\\\\"cost_role\\\\\\\":\\\\\\\"mixed\\\\\\\",\\\\\\\"business_type\\\\\\\":\\\\\\\"min_spend_discount\\\\\\\",\\\\\\\"user_type\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"task_type\\\\\\\":\\\\\\\"no\\\\\\\",\\\\\\\"use_channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"extra_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"coupon_enhance_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"logistics_services\\\\\\\":\\\\\\\"\\\\\\\"}\\\",\\\"promotion_container_type\\\":\\\"commodity_coupons\\\",\\\"valid_time_start\\\":0,\\\"valid_time_end\\\":0,\\\"coupon_deduction_value\\\":\\\"\\\",\\\"is_plus_tagged\\\":0}\"},\"7713486999705093889\":{\"voucher_id\":\"7713798440597604148\",\"voucher_type_id\":\"7713486999705093889\",\"status\":1,\"cost_type\":1,\"cost_role\":3,\"reduction_type\":2,\"claim_user_type\":1,\"use_limit_type\":2,\"claim_time\":1796008663,\"usable_start_time\":1795971600,\"usable_end_time\":1796083200,\"main_order_id\":\"\",\"face_value\":\"25\",\"voucher_business_type\":\"1\",\"cost_role_id\":\"1525653\",\"vap_schema_type\":1,\"background\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"selected\":false,\"promotion_id\":\"\",\"is_best\":false,\"selectable\":true,\"has_multi_count\":false,\"status_text\":\"Claimed\",\"cost_role_text\":\"TikTok Shop coupons\",\"discount_text\":\"25% off\",\"threshold_text\":\"on orders over Rp200rb\",\"use_limit_text\":\"For eligible products.\",\"orientation_text\":\"\",\"odp_schema\":\"\",\"scope_text\":\"\",\"exclusions_text\":\"\",\"currency_symbol\":\"Rp\",\"button_text\":\"Use\",\"valid_time_text\":\"Expires in 21 hours\",\"vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on-splitscreen&voucher_type_id=7713486999705093889&voucher_id=7713798440597604148&biz_code=0&bcm_coupon_id=a0e38457d09ccc7015750cac390b59d6\",\"valid_time_text_style\":1,\"claim_limit_text\":\"\",\"shop_name_text\":\"Platform\",\"residual_quantity_text\":\"\",\"used_count\":0,\"total_count\":0,\"claimed_count\":0,\"residual_quantity_text_style\":0,\"full_vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on&voucher_type_id=7713486999705093889&voucher_id=7713798440597604148&biz_code=0&bcm_coupon_id=a0e38457d09ccc7015750cac390b59d6\",\"unusable_reason_text\":\"\",\"button_state\":0,\"shop_schema\":\"\",\"discount_limit\":\"50000\",\"discount_limit_text\":\"max Rp50rb off\",\"applicable_shipping_text\":\"\",\"shop_photo\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"voucher_display_type\":1,\"tc_lines\":[{\"key\":\"Terms and conditions\",\"value\":\"ec_shop_coupon_cell_tc_tcdetail_content\",\"type\":9,\"item_key\":\"\",\"link\":\"\",\"is_from_tc_data\":true}],\"da_info\":\"{\\\"threshold_amount\\\":\\\"200000\\\",\\\"coupon_type_info\\\":\\\"{\\\\\\\"cost_role\\\\\\\":\\\\\\\"mixed\\\\\\\",\\\\\\\"business_type\\\\\\\":\\\\\\\"min_spend_discount\\\\\\\",\\\\\\\"user_type\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"task_type\\\\\\\":\\\\\\\"no\\\\\\\",\\\\\\\"use_channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"extra_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"coupon_enhance_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"logistics_services\\\\\\\":\\\\\\\"\\\\\\\"}\\\",\\\"shop_id\\\":\\\"\\\",\\\"rights_content\\\":\\\"\\\",\\\"coupon_logo_type\\\":null,\\\"valid_time_end\\\":0,\\\"benefit_type\\\":\\\"\\\",\\\"coupon_type\\\":\\\"1\\\",\\\"coupon_cost_role\\\":\\\"mixed\\\",\\\"coupon_style\\\":\\\"normal\\\",\\\"coupon_type_id\\\":\\\"7713486999705093889\\\",\\\"promotion_code\\\":\\\"\\\",\\\"rights_cnt\\\":0,\\\"coupon_enhance_info\\\":\\\"\\\",\\\"residual_claim_quantity\\\":\\\"\\\",\\\"is_coupon_usable\\\":1,\\\"dmp_set_id\\\":\\\"un01568425\\\",\\\"promotion_container_type\\\":\\\"commodity_coupons\\\",\\\"coupon_amount_value\\\":\\\"50000\\\",\\\"coupon_deduction_value\\\":\\\"\\\",\\\"is_plus_tagged\\\":0,\\\"task_type\\\":\\\"no\\\",\\\"available_limit\\\":\\\"\\\",\\\"coupon_name\\\":\\\"25\\\",\\\"unusable_reason_type\\\":\\\"\\\",\\\"is_from_cashback\\\":0,\\\"promotion_label_level\\\":\\\"\\\",\\\"product_scope\\\":0,\\\"valid_time_start\\\":0,\\\"source_key\\\":\\\"\\\",\\\"coupon_cnt\\\":1,\\\"coupon_id\\\":\\\"7713798440597604148\\\",\\\"template_key\\\":\\\"co_funded_product\\\",\\\"coupon_threshold_value\\\":\\\"200000\\\",\\\"is_plus_tag\\\":0,\\\"instance_key\\\":\\\"\\\"}\"},\"7713224071253739265\":{\"voucher_id\":\"7713798449011459848\",\"voucher_type_id\":\"7713224071253739265\",\"status\":1,\"cost_type\":1,\"cost_role\":3,\"reduction_type\":2,\"claim_user_type\":1,\"use_limit_type\":2,\"claim_time\":1796008663,\"usable_start_time\":1796007600,\"usable_end_time\":1796083200,\"main_order_id\":\"\",\"face_value\":\"25\",\"voucher_business_type\":\"1\",\"cost_role_id\":\"1525653\",\"vap_schema_type\":1,\"background\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"selected\":false,\"promotion_id\":\"\",\"is_best\":false,\"selectable\":true,\"has_multi_count\":false,\"status_text\":\"Claimed\",\"cost_role_text\":\"TikTok Shop coupons\",\"discount_text\":\"25% off\",\"threshold_text\":\"on orders over Rp300rb\",\"use_limit_text\":\"For eligible products.\",\"orientation_text\":\"\",\"odp_schema\":\"\",\"scope_text\":\"\",\"exclusions_text\":\"\",\"currency_symbol\":\"Rp\",\"button_text\":\"Use\",\"valid_time_text\":\"Expires in 21 hours\",\"vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on-splitscreen&voucher_type_id=7713224071253739265&voucher_id=7713798449011459848&biz_code=0&bcm_coupon_id=45b5cf0016ff87162f72e10f45546ba1\",\"valid_time_text_style\":1,\"claim_limit_text\":\"\",\"shop_name_text\":\"Platform\",\"residual_quantity_text\":\"\",\"used_count\":0,\"total_count\":0,\"claimed_count\":0,\"residual_quantity_text_style\":0,\"full_vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on&voucher_type_id=7713224071253739265&voucher_id=7713798449011459848&biz_code=0&bcm_coupon_id=45b5cf0016ff87162f72e10f45546ba1\",\"unusable_reason_text\":\"\",\"button_state\":0,\"shop_schema\":\"\",\"discount_limit\":\"300000\",\"discount_limit_text\":\"max Rp300rb off\",\"applicable_shipping_text\":\"\",\"shop_photo\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"voucher_display_type\":1,\"tc_lines\":[{\"key\":\"Terms and conditions\",\"value\":\"ec_shop_coupon_cell_tc_tcdetail_content\",\"type\":9,\"item_key\":\"\",\"link\":\"\",\"is_from_tc_data\":true}],\"da_info\":\"{\\\"coupon_amount_value\\\":\\\"300000\\\",\\\"is_plus_tag\\\":0,\\\"coupon_type\\\":\\\"1\\\",\\\"threshold_amount\\\":\\\"300000\\\",\\\"shop_id\\\":\\\"\\\",\\\"coupon_threshold_value\\\":\\\"300000\\\",\\\"coupon_logo_type\\\":null,\\\"coupon_cnt\\\":1,\\\"task_type\\\":\\\"no\\\",\\\"product_scope\\\":0,\\\"source_key\\\":\\\"\\\",\\\"valid_time_start\\\":0,\\\"coupon_type_info\\\":\\\"{\\\\\\\"cost_role\\\\\\\":\\\\\\\"mixed\\\\\\\",\\\\\\\"business_type\\\\\\\":\\\\\\\"min_spend_discount\\\\\\\",\\\\\\\"user_type\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"task_type\\\\\\\":\\\\\\\"no\\\\\\\",\\\\\\\"use_channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"extra_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"coupon_enhance_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"logistics_services\\\\\\\":\\\\\\\"\\\\\\\"}\\\",\\\"coupon_cost_role\\\":\\\"mixed\\\",\\\"available_limit\\\":\\\"\\\",\\\"promotion_label_level\\\":\\\"\\\",\\\"rights_cnt\\\":0,\\\"promotion_container_type\\\":\\\"commodity_coupons\\\",\\\"coupon_style\\\":\\\"normal\\\",\\\"is_from_cashback\\\":0,\\\"benefit_type\\\":\\\"\\\",\\\"coupon_deduction_value\\\":\\\"\\\",\\\"is_plus_tagged\\\":0,\\\"coupon_type_id\\\":\\\"7713224071253739265\\\",\\\"template_key\\\":\\\"co_funded_product\\\",\\\"valid_time_end\\\":0,\\\"unusable_reason_type\\\":\\\"\\\",\\\"coupon_name\\\":\\\"25\\\",\\\"promotion_code\\\":\\\"\\\",\\\"rights_content\\\":\\\"\\\",\\\"coupon_enhance_info\\\":\\\"\\\",\\\"instance_key\\\":\\\"\\\",\\\"coupon_id\\\":\\\"7713798449011459848\\\",\\\"residual_claim_quantity\\\":\\\"\\\",\\\"is_coupon_usable\\\":1,\\\"dmp_set_id\\\":\\\"un01503321\\\"}\"},\"7713486999705011969\":{\"voucher_id\":\"7713798419060508424\",\"voucher_type_id\":\"7713486999705011969\",\"status\":1,\"cost_type\":1,\"cost_role\":3,\"reduction_type\":2,\"claim_user_type\":1,\"use_limit_type\":2,\"claim_time\":1796008663,\"usable_start_time\":1795971600,\"usable_end_time\":1796083200,\"main_order_id\":\"\",\"face_value\":\"25\",\"voucher_business_type\":\"1\",\"cost_role_id\":\"1525653\",\"vap_schema_type\":1,\"background\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"selected\":false,\"promotion_id\":\"\",\"is_best\":false,\"selectable\":true,\"has_multi_count\":false,\"status_text\":\"Claimed\",\"cost_role_text\":\"TikTok Shop coupons\",\"discount_text\":\"25% off\",\"threshold_text\":\"on orders over Rp500rb\",\"use_limit_text\":\"For eligible products.\",\"orientation_text\":\"\",\"odp_schema\":\"\",\"scope_text\":\"\",\"exclusions_text\":\"\",\"currency_symbol\":\"Rp\",\"button_text\":\"Use\",\"valid_time_text\":\"Expires in 21 hours\",\"vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on-splitscreen&voucher_type_id=7713486999705011969&voucher_id=7713798419060508424&biz_code=0&bcm_coupon_id=282deed7b9afa14dceb6401db241f141\",\"valid_time_text_style\":1,\"claim_limit_text\":\"\",\"shop_name_text\":\"Platform\",\"residual_quantity_text\":\"\",\"used_count\":0,\"total_count\":0,\"claimed_count\":0,\"residual_quantity_text_style\":0,\"full_vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on&voucher_type_id=7713486999705011969&voucher_id=7713798419060508424&biz_code=0&bcm_coupon_id=282deed7b9afa14dceb6401db241f141\",\"unusable_reason_text\":\"\",\"button_state\":0,\"shop_schema\":\"\",\"discount_limit\":\"600000\",\"discount_limit_text\":\"max Rp600rb off\",\"applicable_shipping_text\":\"\",\"shop_photo\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"voucher_display_type\":1,\"tc_lines\":[{\"key\":\"Terms and conditions\",\"value\":\"ec_shop_coupon_cell_tc_tcdetail_content\",\"type\":9,\"item_key\":\"\",\"link\":\"\",\"is_from_tc_data\":true}],\"da_info\":\"{\\\"promotion_code\\\":\\\"\\\",\\\"instance_key\\\":\\\"\\\",\\\"coupon_type\\\":\\\"1\\\",\\\"coupon_type_id\\\":\\\"7713486999705011969\\\",\\\"promotion_container_type\\\":\\\"commodity_coupons\\\",\\\"coupon_amount_value\\\":\\\"600000\\\",\\\"coupon_threshold_value\\\":\\\"500000\\\",\\\"benefit_type\\\":\\\"\\\",\\\"coupon_logo_type\\\":null,\\\"shop_id\\\":\\\"\\\",\\\"available_limit\\\":\\\"\\\",\\\"rights_content\\\":\\\"\\\",\\\"valid_time_start\\\":0,\\\"valid_time_end\\\":0,\\\"is_plus_tag\\\":0,\\\"template_key\\\":\\\"co_funded_product\\\",\\\"is_coupon_usable\\\":1,\\\"dmp_set_id\\\":\\\"un01504481\\\",\\\"product_scope\\\":0,\\\"is_plus_tagged\\\":0,\\\"coupon_cnt\\\":1,\\\"threshold_amount\\\":\\\"500000\\\",\\\"source_key\\\":\\\"\\\",\\\"coupon_enhance_info\\\":\\\"\\\",\\\"coupon_deduction_value\\\":\\\"\\\",\\\"coupon_name\\\":\\\"25\\\",\\\"coupon_type_info\\\":\\\"{\\\\\\\"cost_role\\\\\\\":\\\\\\\"mixed\\\\\\\",\\\\\\\"business_type\\\\\\\":\\\\\\\"min_spend_discount\\\\\\\",\\\\\\\"user_type\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"task_type\\\\\\\":\\\\\\\"no\\\\\\\",\\\\\\\"use_channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"extra_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"coupon_enhance_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"logistics_services\\\\\\\":\\\\\\\"\\\\\\\"}\\\",\\\"coupon_cost_role\\\":\\\"mixed\\\",\\\"promotion_label_level\\\":\\\"\\\",\\\"rights_cnt\\\":0,\\\"task_type\\\":\\\"no\\\",\\\"is_from_cashback\\\":0,\\\"unusable_reason_type\\\":\\\"\\\",\\\"coupon_style\\\":\\\"normal\\\",\\\"coupon_id\\\":\\\"7713798419060508424\\\",\\\"residual_claim_quantity\\\":\\\"\\\"}\"},\"7713486999704946433\":{\"voucher_id\":\"7713798450829772552\",\"voucher_type_id\":\"7713486999704946433\",\"status\":1,\"cost_type\":1,\"cost_role\":3,\"reduction_type\":2,\"claim_user_type\":1,\"use_limit_type\":2,\"claim_time\":1796008663,\"usable_start_time\":1796007600,\"usable_end_time\":1796083200,\"main_order_id\":\"\",\"face_value\":\"17\",\"voucher_business_type\":\"1\",\"cost_role_id\":\"1525653\",\"vap_schema_type\":1,\"background\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"selected\":false,\"promotion_id\":\"\",\"is_best\":false,\"selectable\":true,\"has_multi_count\":false,\"status_text\":\"Claimed\",\"cost_role_text\":\"TikTok Shop coupons\",\"discount_text\":\"17% off\",\"threshold_text\":\"on orders over Rp750rb\",\"use_limit_text\":\"For eligible products.\",\"orientation_text\":\"\",\"odp_schema\":\"\",\"scope_text\":\"\",\"exclusions_text\":\"\",\"currency_symbol\":\"Rp\",\"button_text\":\"Use\",\"valid_time_text\":\"Expires in 21 hours\",\"vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on-splitscreen&voucher_type_id=7713486999704946433&voucher_id=7713798450829772552&biz_code=0&bcm_coupon_id=b1141e528649299fa71eb53b3e36982b\",\"valid_time_text_style\":1,\"claim_limit_text\":\"\",\"shop_name_text\":\"Platform\",\"residual_quantity_text\":\"\",\"used_count\":0,\"total_count\":0,\"claimed_count\":0,\"residual_quantity_text_style\":0,\"full_vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on&voucher_type_id=7713486999704946433&voucher_id=7713798450829772552&biz_code=0&bcm_coupon_id=b1141e528649299fa71eb53b3e36982b\",\"unusable_reason_text\":\"\",\"button_state\":0,\"shop_schema\":\"\",\"discount_limit\":\"1000000\",\"discount_limit_text\":\"max Rp1jt off\",\"applicable_shipping_text\":\"\",\"shop_photo\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"voucher_display_type\":1,\"tc_lines\":[{\"key\":\"Terms and conditions\",\"value\":\"ec_shop_coupon_cell_tc_tcdetail_content\",\"type\":9,\"item_key\":\"\",\"link\":\"\",\"is_from_tc_data\":true}],\"da_info\":\"{\\\"available_limit\\\":\\\"\\\",\\\"is_from_cashback\\\":0,\\\"coupon_enhance_info\\\":\\\"\\\",\\\"benefit_type\\\":\\\"\\\",\\\"coupon_name\\\":\\\"17\\\",\\\"threshold_amount\\\":\\\"750000\\\",\\\"coupon_cost_role\\\":\\\"mixed\\\",\\\"promotion_code\\\":\\\"\\\",\\\"rights_content\\\":\\\"\\\",\\\"source_key\\\":\\\"\\\",\\\"instance_key\\\":\\\"\\\",\\\"coupon_id\\\":\\\"7713798450829772552\\\",\\\"product_scope\\\":0,\\\"coupon_threshold_value\\\":\\\"750000\\\",\\\"valid_time_end\\\":0,\\\"task_type\\\":\\\"no\\\",\\\"dmp_set_id\\\":\\\"un01504421\\\",\\\"rights_cnt\\\":0,\\\"coupon_deduction_value\\\":\\\"\\\",\\\"coupon_type_id\\\":\\\"7713486999704946433\\\",\\\"residual_claim_quantity\\\":\\\"\\\",\\\"is_coupon_usable\\\":1,\\\"template_key\\\":\\\"co_funded_product\\\",\\\"coupon_logo_type\\\":null,\\\"coupon_type\\\":\\\"1\\\",\\\"coupon_style\\\":\\\"normal\\\",\\\"shop_id\\\":\\\"\\\",\\\"unusable_reason_type\\\":\\\"\\\",\\\"promotion_container_type\\\":\\\"commodity_coupons\\\",\\\"is_plus_tag\\\":0,\\\"coupon_type_info\\\":\\\"{\\\\\\\"cost_role\\\\\\\":\\\\\\\"mixed\\\\\\\",\\\\\\\"business_type\\\\\\\":\\\\\\\"min_spend_discount\\\\\\\",\\\\\\\"user_type\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"task_type\\\\\\\":\\\\\\\"no\\\\\\\",\\\\\\\"use_channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"extra_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"coupon_enhance_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"logistics_services\\\\\\\":\\\\\\\"\\\\\\\"}\\\",\\\"promotion_label_level\\\":\\\"\\\",\\\"coupon_amount_value\\\":\\\"1000000\\\",\\\"valid_time_start\\\":0,\\\"is_plus_tagged\\\":0,\\\"coupon_cnt\\\":1}\"},\"7713486999705028353\":{\"voucher_id\":\"7713798428628092690\",\"voucher_type_id\":\"7713486999705028353\",\"status\":1,\"cost_type\":1,\"cost_role\":3,\"reduction_type\":2,\"claim_user_type\":1,\"use_limit_type\":2,\"claim_time\":1796008663,\"usable_start_time\":1796007600,\"usable_end_time\":1796083200,\"main_order_id\":\"\",\"face_value\":\"25\",\"voucher_business_type\":\"1\",\"cost_role_id\":\"1525653\",\"vap_schema_type\":1,\"background\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"selected\":false,\"promotion_id\":\"\",\"is_best\":false,\"selectable\":true,\"has_multi_count\":false,\"status_text\":\"Claimed\",\"cost_role_text\":\"TikTok Shop coupons\",\"discount_text\":\"25% off\",\"threshold_text\":\"on orders over Rp500rb\",\"use_limit_text\":\"For eligible products.\",\"orientation_text\":\"\",\"odp_schema\":\"\",\"scope_text\":\"\",\"exclusions_text\":\"\",\"currency_symbol\":\"Rp\",\"button_text\":\"Use\",\"valid_time_text\":\"Expires in 21 hours\",\"vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on-splitscreen&voucher_type_id=7713486999705028353&voucher_id=7713798428628092690&biz_code=0&bcm_coupon_id=ed6b368f2ea622fed7d25c86195ab349\",\"valid_time_text_style\":1,\"claim_limit_text\":\"\",\"shop_name_text\":\"Platform\",\"residual_quantity_text\":\"\",\"used_count\":0,\"total_count\":0,\"claimed_count\":0,\"residual_quantity_text_style\":0,\"full_vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on&voucher_type_id=7713486999705028353&voucher_id=7713798428628092690&biz_code=0&bcm_coupon_id=ed6b368f2ea622fed7d25c86195ab349\",\"unusable_reason_text\":\"\",\"button_state\":0,\"shop_schema\":\"\",\"discount_limit\":\"600000\",\"discount_limit_text\":\"max Rp600rb off\",\"applicable_shipping_text\":\"\",\"shop_photo\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"voucher_display_type\":1,\"tc_lines\":[{\"key\":\"Terms and conditions\",\"value\":\"ec_shop_coupon_cell_tc_tcdetail_content\",\"type\":9,\"item_key\":\"\",\"link\":\"\",\"is_from_tc_data\":true}],\"da_info\":\"{\\\"rights_cnt\\\":0,\\\"coupon_cnt\\\":1,\\\"coupon_cost_role\\\":\\\"mixed\\\",\\\"unusable_reason_type\\\":\\\"\\\",\\\"promotion_label_level\\\":\\\"\\\",\\\"promotion_code\\\":\\\"\\\",\\\"rights_content\\\":\\\"\\\",\\\"template_key\\\":\\\"co_funded_product\\\",\\\"coupon_threshold_value\\\":\\\"500000\\\",\\\"coupon_logo_type\\\":null,\\\"coupon_id\\\":\\\"7713798428628092690\\\",\\\"dmp_set_id\\\":\\\"un01504481\\\",\\\"is_plus_tag\\\":0,\\\"instance_key\\\":\\\"\\\",\\\"product_scope\\\":0,\\\"valid_time_start\\\":0,\\\"coupon_style\\\":\\\"normal\\\",\\\"source_key\\\":\\\"\\\",\\\"available_limit\\\":\\\"\\\",\\\"coupon_type_id\\\":\\\"7713486999705028353\\\",\\\"residual_claim_quantity\\\":\\\"\\\",\\\"is_coupon_usable\\\":1,\\\"is_from_cashback\\\":0,\\\"promotion_container_type\\\":\\\"commodity_coupons\\\",\\\"benefit_type\\\":\\\"\\\",\\\"coupon_type\\\":\\\"1\\\",\\\"coupon_name\\\":\\\"25\\\",\\\"threshold_amount\\\":\\\"500000\\\",\\\"coupon_amount_value\\\":\\\"600000\\\",\\\"coupon_enhance_info\\\":\\\"\\\",\\\"valid_time_end\\\":0,\\\"coupon_deduction_value\\\":\\\"\\\",\\\"is_plus_tagged\\\":0,\\\"coupon_type_info\\\":\\\"{\\\\\\\"cost_role\\\\\\\":\\\\\\\"mixed\\\\\\\",\\\\\\\"business_type\\\\\\\":\\\\\\\"min_spend_discount\\\\\\\",\\\\\\\"user_type\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"task_type\\\\\\\":\\\\\\\"no\\\\\\\",\\\\\\\"use_channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"extra_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"coupon_enhance_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"logistics_services\\\\\\\":\\\\\\\"\\\\\\\"}\\\",\\\"shop_id\\\":\\\"\\\",\\\"task_type\\\":\\\"no\\\"}\"},\"7713224071253870337\":{\"voucher_id\":\"7713798442531079944\",\"voucher_type_id\":\"7713224071253870337\",\"status\":1,\"cost_type\":1,\"cost_role\":3,\"reduction_type\":2,\"claim_user_type\":1,\"use_limit_type\":2,\"claim_time\":1796008663,\"usable_start_time\":1795971600,\"usable_end_time\":1796083200,\"main_order_id\":\"\",\"face_value\":\"17\",\"voucher_business_type\":\"1\",\"cost_role_id\":\"1525653\",\"vap_schema_type\":1,\"background\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"selected\":false,\"promotion_id\":\"\",\"is_best\":false,\"selectable\":true,\"has_multi_count\":false,\"status_text\":\"Claimed\",\"cost_role_text\":\"TikTok Shop coupons\",\"discount_text\":\"17% off\",\"threshold_text\":\"on orders over Rp750rb\",\"use_limit_text\":\"For eligible products.\",\"orientation_text\":\"\",\"odp_schema\":\"\",\"scope_text\":\"\",\"exclusions_text\":\"\",\"currency_symbol\":\"Rp\",\"button_text\":\"Use\",\"valid_time_text\":\"Expires in 21 hours\",\"vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on-splitscreen&voucher_type_id=7713224071253870337&voucher_id=7713798442531079944&biz_code=0&bcm_coupon_id=20ee87c814d8e7b03c45ef483d8d405b\",\"valid_time_text_style\":1,\"claim_limit_text\":\"\",\"shop_name_text\":\"Platform\",\"residual_quantity_text\":\"\",\"used_count\":0,\"total_count\":0,\"claimed_count\":0,\"residual_quantity_text_style\":0,\"full_vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on&voucher_type_id=7713224071253870337&voucher_id=7713798442531079944&biz_code=0&bcm_coupon_id=20ee87c814d8e7b03c45ef483d8d405b\",\"unusable_reason_text\":\"\",\"button_state\":0,\"shop_schema\":\"\",\"discount_limit\":\"1000000\",\"discount_limit_text\":\"max Rp1jt off\",\"applicable_shipping_text\":\"\",\"shop_photo\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"voucher_display_type\":1,\"tc_lines\":[{\"key\":\"Terms and conditions\",\"value\":\"ec_shop_coupon_cell_tc_tcdetail_content\",\"type\":9,\"item_key\":\"\",\"link\":\"\",\"is_from_tc_data\":true}],\"da_info\":\"{\\\"rights_content\\\":\\\"\\\",\\\"promotion_container_type\\\":\\\"commodity_coupons\\\",\\\"is_coupon_usable\\\":1,\\\"dmp_set_id\\\":\\\"un01503583\\\",\\\"rights_cnt\\\":0,\\\"source_key\\\":\\\"\\\",\\\"coupon_amount_value\\\":\\\"1000000\\\",\\\"valid_time_end\\\":0,\\\"is_plus_tagged\\\":0,\\\"coupon_name\\\":\\\"17\\\",\\\"shop_id\\\":\\\"\\\",\\\"promotion_label_level\\\":\\\"\\\",\\\"promotion_code\\\":\\\"\\\",\\\"valid_time_start\\\":0,\\\"coupon_cnt\\\":1,\\\"coupon_type_id\\\":\\\"7713224071253870337\\\",\\\"task_type\\\":\\\"no\\\",\\\"template_key\\\":\\\"co_funded_product\\\",\\\"is_plus_tag\\\":0,\\\"coupon_deduction_value\\\":\\\"\\\",\\\"available_limit\\\":\\\"\\\",\\\"residual_claim_quantity\\\":\\\"\\\",\\\"coupon_cost_role\\\":\\\"mixed\\\",\\\"coupon_id\\\":\\\"7713798442531079944\\\",\\\"unusable_reason_type\\\":\\\"\\\",\\\"benefit_type\\\":\\\"\\\",\\\"coupon_logo_type\\\":null,\\\"coupon_enhance_info\\\":\\\"\\\",\\\"instance_key\\\":\\\"\\\",\\\"threshold_amount\\\":\\\"750000\\\",\\\"coupon_style\\\":\\\"normal\\\",\\\"coupon_threshold_value\\\":\\\"750000\\\",\\\"coupon_type\\\":\\\"1\\\",\\\"coupon_type_info\\\":\\\"{\\\\\\\"cost_role\\\\\\\":\\\\\\\"mixed\\\\\\\",\\\\\\\"business_type\\\\\\\":\\\\\\\"min_spend_discount\\\\\\\",\\\\\\\"user_type\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"task_type\\\\\\\":\\\\\\\"no\\\\\\\",\\\\\\\"use_channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"extra_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"coupon_enhance_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"logistics_services\\\\\\\":\\\\\\\"\\\\\\\"}\\\",\\\"is_from_cashback\\\":0,\\\"product_scope\\\":0}\"},\"7713121241800394497\":{\"voucher_id\":\"7713798444120983302\",\"voucher_type_id\":\"7713121241800394497\",\"status\":1,\"cost_type\":1,\"cost_role\":3,\"reduction_type\":2,\"claim_user_type\":1,\"use_limit_type\":2,\"claim_time\":1796008663,\"usable_start_time\":1795971600,\"usable_end_time\":1796083200,\"main_order_id\":\"\",\"face_value\":\"20\",\"voucher_business_type\":\"1\",\"cost_role_id\":\"1525653\",\"vap_schema_type\":1,\"background\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"selected\":false,\"promotion_id\":\"\",\"is_best\":false,\"selectable\":true,\"has_multi_count\":false,\"status_text\":\"Claimed\",\"cost_role_text\":\"TikTok Shop coupons\",\"discount_text\":\"20% off\",\"threshold_text\":\"on orders over Rp1jt\",\"use_limit_text\":\"For eligible products.\",\"orientation_text\":\"\",\"odp_schema\":\"\",\"scope_text\":\"\",\"exclusions_text\":\"\",\"currency_symbol\":\"Rp\",\"button_text\":\"Use\",\"valid_time_text\":\"Expires in 21 hours\",\"vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on-splitscreen&voucher_type_id=7713121241800394497&voucher_id=7713798444120983302&biz_code=0&bcm_coupon_id=985c7693d171e8ae3d6567db46f8c3c4\",\"valid_time_text_style\":1,\"claim_limit_text\":\"\",\"shop_name_text\":\"Platform\",\"residual_quantity_text\":\"\",\"used_count\":0,\"total_count\":0,\"claimed_count\":0,\"residual_quantity_text_style\":0,\"full_vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on&voucher_type_id=7713121241800394497&voucher_id=7713798444120983302&biz_code=0&bcm_coupon_id=985c7693d171e8ae3d6567db46f8c3c4\",\"unusable_reason_text\":\"\",\"button_state\":0,\"shop_schema\":\"\",\"discount_limit\":\"1200000\",\"discount_limit_text\":\"max Rp1,2jt off\",\"applicable_shipping_text\":\"\",\"shop_photo\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"voucher_display_type\":1,\"tc_lines\":[{\"key\":\"Terms and conditions\",\"value\":\"ec_shop_coupon_cell_tc_tcdetail_content\",\"type\":9,\"item_key\":\"\",\"link\":\"\",\"is_from_tc_data\":true}],\"da_info\":\"{\\\"promotion_code\\\":\\\"\\\",\\\"product_scope\\\":0,\\\"is_plus_tagged\\\":0,\\\"coupon_cost_role\\\":\\\"mixed\\\",\\\"coupon_type_id\\\":\\\"7713121241800394497\\\",\\\"coupon_amount_value\\\":\\\"1200000\\\",\\\"valid_time_start\\\":0,\\\"coupon_cnt\\\":1,\\\"coupon_style\\\":\\\"normal\\\",\\\"source_key\\\":\\\"\\\",\\\"benefit_type\\\":\\\"\\\",\\\"template_key\\\":\\\"co_funded_product\\\",\\\"residual_claim_quantity\\\":\\\"\\\",\\\"coupon_id\\\":\\\"7713798444120983302\\\",\\\"task_type\\\":\\\"no\\\",\\\"rights_content\\\":\\\"\\\",\\\"instance_key\\\":\\\"\\\",\\\"coupon_type_info\\\":\\\"{\\\\\\\"cost_role\\\\\\\":\\\\\\\"mixed\\\\\\\",\\\\\\\"business_type\\\\\\\":\\\\\\\"min_spend_discount\\\\\\\",\\\\\\\"user_type\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"task_type\\\\\\\":\\\\\\\"no\\\\\\\",\\\\\\\"use_channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"extra_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"coupon_enhance_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"logistics_services\\\\\\\":\\\\\\\"\\\\\\\"}\\\",\\\"available_limit\\\":\\\"\\\",\\\"rights_cnt\\\":0,\\\"coupon_enhance_info\\\":\\\"\\\",\\\"promotion_container_type\\\":\\\"commodity_coupons\\\",\\\"coupon_threshold_value\\\":\\\"1000000\\\",\\\"valid_time_end\\\":0,\\\"coupon_deduction_value\\\":\\\"\\\",\\\"coupon_type\\\":\\\"1\\\",\\\"threshold_amount\\\":\\\"1000000\\\",\\\"coupon_logo_type\\\":null,\\\"unusable_reason_type\\\":\\\"\\\",\\\"is_from_cashback\\\":0,\\\"promotion_label_level\\\":\\\"\\\",\\\"dmp_set_id\\\":\\\"un01651959\\\",\\\"is_plus_tag\\\":0,\\\"is_coupon_usable\\\":1,\\\"coupon_name\\\":\\\"20\\\",\\\"shop_id\\\":\\\"\\\"}\"},\"7713121241800378113\":{\"voucher_id\":\"7713798448185018120\",\"voucher_type_id\":\"7713121241800378113\",\"status\":1,\"cost_type\":1,\"cost_role\":3,\"reduction_type\":2,\"claim_user_type\":1,\"use_limit_type\":2,\"claim_time\":1796008663,\"usable_start_time\":1795971600,\"usable_end_time\":1796083200,\"main_order_id\":\"\",\"face_value\":\"15\",\"voucher_business_type\":\"1\",\"cost_role_id\":\"1525653\",\"vap_schema_type\":1,\"background\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"selected\":false,\"promotion_id\":\"\",\"is_best\":false,\"selectable\":true,\"has_multi_count\":false,\"status_text\":\"Claimed\",\"cost_role_text\":\"TikTok Shop coupons\",\"discount_text\":\"15% off\",\"threshold_text\":\"on orders over Rp70rb\",\"use_limit_text\":\"For eligible products.\",\"orientation_text\":\"\",\"odp_schema\":\"\",\"scope_text\":\"\",\"exclusions_text\":\"\",\"currency_symbol\":\"Rp\",\"button_text\":\"Use\",\"valid_time_text\":\"Expires in 21 hours\",\"vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on-splitscreen&voucher_type_id=7713121241800378113&voucher_id=7713798448185018120&biz_code=0&bcm_coupon_id=f151083f6b6f6c59552bcd6bb3e55d74\",\"valid_time_text_style\":1,\"claim_limit_text\":\"\",\"shop_name_text\":\"Platform\",\"residual_quantity_text\":\"\",\"used_count\":0,\"total_count\":0,\"claimed_count\":0,\"residual_quantity_text_style\":0,\"full_vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on&voucher_type_id=7713121241800378113&voucher_id=7713798448185018120&biz_code=0&bcm_coupon_id=f151083f6b6f6c59552bcd6bb3e55d74\",\"unusable_reason_text\":\"\",\"button_state\":0,\"shop_schema\":\"\",\"discount_limit\":\"70000\",\"discount_limit_text\":\"max Rp70rb off\",\"applicable_shipping_text\":\"\",\"shop_photo\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"voucher_display_type\":1,\"tc_lines\":[{\"key\":\"Terms and conditions\",\"value\":\"ec_shop_coupon_cell_tc_tcdetail_content\",\"type\":9,\"item_key\":\"\",\"link\":\"\",\"is_from_tc_data\":true}],\"da_info\":\"{\\\"is_plus_tagged\\\":0,\\\"coupon_cnt\\\":1,\\\"coupon_type\\\":\\\"1\\\",\\\"coupon_cost_role\\\":\\\"mixed\\\",\\\"promotion_code\\\":\\\"\\\",\\\"rights_cnt\\\":0,\\\"source_key\\\":\\\"\\\",\\\"valid_time_start\\\":0,\\\"benefit_type\\\":\\\"\\\",\\\"coupon_style\\\":\\\"normal\\\",\\\"shop_id\\\":\\\"\\\",\\\"task_type\\\":\\\"no\\\",\\\"is_coupon_usable\\\":1,\\\"promotion_container_type\\\":\\\"commodity_coupons\\\",\\\"coupon_deduction_value\\\":\\\"\\\",\\\"threshold_amount\\\":\\\"70000\\\",\\\"available_limit\\\":\\\"\\\",\\\"residual_claim_quantity\\\":\\\"\\\",\\\"rights_content\\\":\\\"\\\",\\\"template_key\\\":\\\"co_funded_product\\\",\\\"unusable_reason_type\\\":\\\"\\\",\\\"coupon_name\\\":\\\"15\\\",\\\"coupon_type_info\\\":\\\"{\\\\\\\"cost_role\\\\\\\":\\\\\\\"mixed\\\\\\\",\\\\\\\"business_type\\\\\\\":\\\\\\\"min_spend_discount\\\\\\\",\\\\\\\"user_type\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"task_type\\\\\\\":\\\\\\\"no\\\\\\\",\\\\\\\"use_channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"extra_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"coupon_enhance_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"logistics_services\\\\\\\":\\\\\\\"\\\\\\\"}\\\",\\\"coupon_id\\\":\\\"7713798448185018120\\\",\\\"is_from_cashback\\\":0,\\\"coupon_enhance_info\\\":\\\"\\\",\\\"promotion_label_level\\\":\\\"\\\",\\\"dmp_set_id\\\":\\\"un01651959\\\",\\\"product_scope\\\":0,\\\"coupon_amount_value\\\":\\\"70000\\\",\\\"is_plus_tag\\\":0,\\\"coupon_logo_type\\\":null,\\\"coupon_type_id\\\":\\\"7713121241800378113\\\",\\\"coupon_threshold_value\\\":\\\"70000\\\",\\\"valid_time_end\\\":0,\\\"instance_key\\\":\\\"\\\"}\"},\"7713121241800279809\":{\"voucher_id\":\"7713798432747489032\",\"voucher_type_id\":\"7713121241800279809\",\"status\":1,\"cost_type\":1,\"cost_role\":3,\"reduction_type\":2,\"claim_user_type\":1,\"use_limit_type\":2,\"claim_time\":1796008663,\"usable_start_time\":1795971600,\"usable_end_time\":1796083200,\"main_order_id\":\"\",\"face_value\":\"15\",\"voucher_business_type\":\"1\",\"cost_role_id\":\"1525653\",\"vap_schema_type\":1,\"background\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"selected\":false,\"promotion_id\":\"\",\"is_best\":false,\"selectable\":true,\"has_multi_count\":false,\"status_text\":\"Claimed\",\"cost_role_text\":\"TikTok Shop coupons\",\"discount_text\":\"15% off\",\"threshold_text\":\"on orders over Rp70rb\",\"use_limit_text\":\"For eligible products.\",\"orientation_text\":\"\",\"odp_schema\":\"\",\"scope_text\":\"\",\"exclusions_text\":\"\",\"currency_symbol\":\"Rp\",\"button_text\":\"Use\",\"valid_time_text\":\"Expires in 21 hours\",\"vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on-splitscreen&voucher_type_id=7713121241800279809&voucher_id=7713798432747489032&biz_code=0&bcm_coupon_id=9bdfe676a2240cc16b954a5564cc0c07\",\"valid_time_text_style\":1,\"claim_limit_text\":\"\",\"shop_name_text\":\"Platform\",\"residual_quantity_text\":\"\",\"used_count\":0,\"total_count\":0,\"claimed_count\":0,\"residual_quantity_text_style\":0,\"full_vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on&voucher_type_id=7713121241800279809&voucher_id=7713798432747489032&biz_code=0&bcm_coupon_id=9bdfe676a2240cc16b954a5564cc0c07\",\"unusable_reason_text\":\"\",\"button_state\":0,\"shop_schema\":\"\",\"discount_limit\":\"70000\",\"discount_limit_text\":\"max Rp70rb off\",\"applicable_shipping_text\":\"\",\"shop_photo\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"voucher_display_type\":1,\"tc_lines\":[{\"key\":\"Terms and conditions\",\"value\":\"ec_shop_coupon_cell_tc_tcdetail_content\",\"type\":9,\"item_key\":\"\",\"link\":\"\",\"is_from_tc_data\":true}],\"da_info\":\"{\\\"coupon_id\\\":\\\"7713798432747489032\\\",\\\"promotion_container_type\\\":\\\"commodity_coupons\\\",\\\"coupon_amount_value\\\":\\\"70000\\\",\\\"valid_time_end\\\":0,\\\"instance_key\\\":\\\"\\\",\\\"coupon_cnt\\\":1,\\\"task_type\\\":\\\"no\\\",\\\"is_coupon_usable\\\":1,\\\"unusable_reason_type\\\":\\\"\\\",\\\"dmp_set_id\\\":\\\"un01651910\\\",\\\"source_key\\\":\\\"\\\",\\\"coupon_deduction_value\\\":\\\"\\\",\\\"coupon_enhance_info\\\":\\\"\\\",\\\"valid_time_start\\\":0,\\\"coupon_name\\\":\\\"15\\\",\\\"coupon_type_info\\\":\\\"{\\\\\\\"cost_role\\\\\\\":\\\\\\\"mixed\\\\\\\",\\\\\\\"business_type\\\\\\\":\\\\\\\"min_spend_discount\\\\\\\",\\\\\\\"user_type\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"task_type\\\\\\\":\\\\\\\"no\\\\\\\",\\\\\\\"use_channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"extra_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"coupon_enhance_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"logistics_services\\\\\\\":\\\\\\\"\\\\\\\"}\\\",\\\"coupon_cost_role\\\":\\\"mixed\\\",\\\"coupon_style\\\":\\\"normal\\\",\\\"available_limit\\\":\\\"\\\",\\\"coupon_type_id\\\":\\\"7713121241800279809\\\",\\\"product_scope\\\":0,\\\"template_key\\\":\\\"co_funded_product\\\",\\\"coupon_type\\\":\\\"1\\\",\\\"shop_id\\\":\\\"\\\",\\\"is_from_cashback\\\":0,\\\"promotion_label_level\\\":\\\"\\\",\\\"promotion_code\\\":\\\"\\\",\\\"benefit_type\\\":\\\"\\\",\\\"is_plus_tag\\\":0,\\\"coupon_logo_type\\\":null,\\\"rights_content\\\":\\\"\\\",\\\"coupon_threshold_value\\\":\\\"70000\\\",\\\"is_plus_tagged\\\":0,\\\"threshold_amount\\\":\\\"70000\\\",\\\"residual_claim_quantity\\\":\\\"\\\",\\\"rights_cnt\\\":0}\"},\"7713486999704930049\":{\"voucher_id\":\"7713798426492684039\",\"voucher_type_id\":\"7713486999704930049\",\"status\":1,\"cost_type\":1,\"cost_role\":3,\"reduction_type\":2,\"claim_user_type\":1,\"use_limit_type\":2,\"claim_time\":1796008663,\"usable_start_time\":1795971600,\"usable_end_time\":1796083200,\"main_order_id\":\"\",\"face_value\":\"17\",\"voucher_business_type\":\"1\",\"cost_role_id\":\"1525653\",\"vap_schema_type\":1,\"background\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"selected\":false,\"promotion_id\":\"\",\"is_best\":false,\"selectable\":true,\"has_multi_count\":false,\"status_text\":\"Claimed\",\"cost_role_text\":\"TikTok Shop coupons\",\"discount_text\":\"17% off\",\"threshold_text\":\"on orders over Rp750rb\",\"use_limit_text\":\"For eligible products.\",\"orientation_text\":\"\",\"odp_schema\":\"\",\"scope_text\":\"\",\"exclusions_text\":\"\",\"currency_symbol\":\"Rp\",\"button_text\":\"Use\",\"valid_time_text\":\"Expires in 21 hours\",\"vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on-splitscreen&voucher_type_id=7713486999704930049&voucher_id=7713798426492684039&biz_code=0&bcm_coupon_id=c614de340a09d557cf53f6b03c111add\",\"valid_time_text_style\":1,\"claim_limit_text\":\"\",\"shop_name_text\":\"Platform\",\"residual_quantity_text\":\"\",\"used_count\":0,\"total_count\":0,\"claimed_count\":0,\"residual_quantity_text_style\":0,\"full_vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on&voucher_type_id=7713486999704930049&voucher_id=7713798426492684039&biz_code=0&bcm_coupon_id=c614de340a09d557cf53f6b03c111add\",\"unusable_reason_text\":\"\",\"button_state\":0,\"shop_schema\":\"\",\"discount_limit\":\"1000000\",\"discount_limit_text\":\"max Rp1jt off\",\"applicable_shipping_text\":\"\",\"shop_photo\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"voucher_display_type\":1,\"tc_lines\":[{\"key\":\"Terms and conditions\",\"value\":\"ec_shop_coupon_cell_tc_tcdetail_content\",\"type\":9,\"item_key\":\"\",\"link\":\"\",\"is_from_tc_data\":true}],\"da_info\":\"{\\\"available_limit\\\":\\\"\\\",\\\"residual_claim_quantity\\\":\\\"\\\",\\\"is_coupon_usable\\\":1,\\\"is_from_cashback\\\":0,\\\"template_key\\\":\\\"co_funded_product\\\",\\\"coupon_enhance_info\\\":\\\"\\\",\\\"coupon_threshold_value\\\":\\\"750000\\\",\\\"valid_time_start\\\":0,\\\"coupon_name\\\":\\\"17\\\",\\\"coupon_type_id\\\":\\\"7713486999704930049\\\",\\\"benefit_type\\\":\\\"\\\",\\\"coupon_deduction_value\\\":\\\"\\\",\\\"instance_key\\\":\\\"\\\",\\\"coupon_id\\\":\\\"7713798426492684039\\\",\\\"promotion_label_level\\\":\\\"\\\",\\\"rights_cnt\\\":0,\\\"rights_content\\\":\\\"\\\",\\\"unusable_reason_type\\\":\\\"\\\",\\\"product_scope\\\":0,\\\"source_key\\\":\\\"\\\",\\\"promotion_container_type\\\":\\\"commodity_coupons\\\",\\\"valid_time_end\\\":0,\\\"is_plus_tag\\\":0,\\\"coupon_logo_type\\\":null,\\\"promotion_code\\\":\\\"\\\",\\\"dmp_set_id\\\":\\\"un01504421\\\",\\\"is_plus_tagged\\\":0,\\\"coupon_amount_value\\\":\\\"1000000\\\",\\\"coupon_type\\\":\\\"1\\\",\\\"coupon_cost_role\\\":\\\"mixed\\\",\\\"coupon_style\\\":\\\"normal\\\",\\\"shop_id\\\":\\\"\\\",\\\"threshold_amount\\\":\\\"750000\\\",\\\"coupon_type_info\\\":\\\"{\\\\\\\"cost_role\\\\\\\":\\\\\\\"mixed\\\\\\\",\\\\\\\"business_type\\\\\\\":\\\\\\\"min_spend_discount\\\\\\\",\\\\\\\"user_type\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"task_type\\\\\\\":\\\\\\\"no\\\\\\\",\\\\\\\"use_channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"extra_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"coupon_enhance_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"logistics_services\\\\\\\":\\\\\\\"\\\\\\\"}\\\",\\\"task_type\\\":\\\"no\\\",\\\"coupon_cnt\\\":1}\"},\"7713224071253952257\":{\"voucher_id\":\"7713798424537810689\",\"voucher_type_id\":\"7713224071253952257\",\"status\":1,\"cost_type\":1,\"cost_role\":3,\"reduction_type\":2,\"claim_user_type\":1,\"use_limit_type\":2,\"claim_time\":1796008663,\"usable_start_time\":1795971600,\"usable_end_time\":1796083200,\"main_order_id\":\"\",\"face_value\":\"20\",\"voucher_business_type\":\"1\",\"cost_role_id\":\"1525653\",\"vap_schema_type\":1,\"background\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"selected\":false,\"promotion_id\":\"\",\"is_best\":false,\"selectable\":true,\"has_multi_count\":false,\"status_text\":\"Claimed\",\"cost_role_text\":\"TikTok Shop coupons\",\"discount_text\":\"20% off\",\"threshold_text\":\"on orders over Rp100rb\",\"use_limit_text\":\"For eligible products.\",\"orientation_text\":\"\",\"odp_schema\":\"\",\"scope_text\":\"\",\"exclusions_text\":\"\",\"currency_symbol\":\"Rp\",\"button_text\":\"Use\",\"valid_time_text\":\"Expires in 21 hours\",\"vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on-splitscreen&voucher_type_id=7713224071253952257&voucher_id=7713798424537810689&biz_code=0&bcm_coupon_id=3afc5f0b1b0e36480524c396b8ac4327\",\"valid_time_text_style\":1,\"claim_limit_text\":\"\",\"shop_name_text\":\"Platform\",\"residual_quantity_text\":\"\",\"used_count\":0,\"total_count\":0,\"claimed_count\":0,\"residual_quantity_text_style\":0,\"full_vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on&voucher_type_id=7713224071253952257&voucher_id=7713798424537810689&biz_code=0&bcm_coupon_id=3afc5f0b1b0e36480524c396b8ac4327\",\"unusable_reason_text\":\"\",\"button_state\":0,\"shop_schema\":\"\",\"discount_limit\":\"100000\",\"discount_limit_text\":\"max Rp100rb off\",\"applicable_shipping_text\":\"\",\"shop_photo\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"voucher_display_type\":1,\"tc_lines\":[{\"key\":\"Terms and conditions\",\"value\":\"ec_shop_coupon_cell_tc_tcdetail_content\",\"type\":9,\"item_key\":\"\",\"link\":\"\",\"is_from_tc_data\":true}],\"da_info\":\"{\\\"unusable_reason_type\\\":\\\"\\\",\\\"promotion_container_type\\\":\\\"commodity_coupons\\\",\\\"coupon_logo_type\\\":null,\\\"is_plus_tagged\\\":0,\\\"coupon_name\\\":\\\"20\\\",\\\"is_from_cashback\\\":0,\\\"promotion_label_level\\\":\\\"\\\",\\\"coupon_type\\\":\\\"1\\\",\\\"coupon_cost_role\\\":\\\"mixed\\\",\\\"shop_id\\\":\\\"\\\",\\\"coupon_id\\\":\\\"7713798424537810689\\\",\\\"promotion_code\\\":\\\"\\\",\\\"dmp_set_id\\\":\\\"un01503585\\\",\\\"rights_cnt\\\":0,\\\"is_plus_tag\\\":0,\\\"template_key\\\":\\\"co_funded_product\\\",\\\"coupon_enhance_info\\\":\\\"\\\",\\\"coupon_style\\\":\\\"normal\\\",\\\"available_limit\\\":\\\"\\\",\\\"is_coupon_usable\\\":1,\\\"rights_content\\\":\\\"\\\",\\\"instance_key\\\":\\\"\\\",\\\"coupon_type_info\\\":\\\"{\\\\\\\"cost_role\\\\\\\":\\\\\\\"mixed\\\\\\\",\\\\\\\"business_type\\\\\\\":\\\\\\\"min_spend_discount\\\\\\\",\\\\\\\"user_type\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"task_type\\\\\\\":\\\\\\\"no\\\\\\\",\\\\\\\"use_channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"extra_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"coupon_enhance_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"logistics_services\\\\\\\":\\\\\\\"\\\\\\\"}\\\",\\\"coupon_threshold_value\\\":\\\"100000\\\",\\\"valid_time_start\\\":0,\\\"valid_time_end\\\":0,\\\"coupon_type_id\\\":\\\"7713224071253952257\\\",\\\"coupon_deduction_value\\\":\\\"\\\",\\\"threshold_amount\\\":\\\"100000\\\",\\\"task_type\\\":\\\"no\\\",\\\"residual_claim_quantity\\\":\\\"\\\",\\\"source_key\\\":\\\"\\\",\\\"coupon_amount_value\\\":\\\"100000\\\",\\\"product_scope\\\":0,\\\"benefit_type\\\":\\\"\\\",\\\"coupon_cnt\\\":1}\"},\"7713486999704848129\":{\"voucher_id\":\"7713798421673264914\",\"voucher_type_id\":\"7713486999704848129\",\"status\":1,\"cost_type\":1,\"cost_role\":3,\"reduction_type\":2,\"claim_user_type\":1,\"use_limit_type\":2,\"claim_time\":1796008663,\"usable_start_time\":1796007600,\"usable_end_time\":1796083200,\"main_order_id\":\"\",\"face_value\":\"30\",\"voucher_business_type\":\"1\",\"cost_role_id\":\"1525653\",\"vap_schema_type\":1,\"background\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"selected\":false,\"promotion_id\":\"\",\"is_best\":false,\"selectable\":true,\"has_multi_count\":false,\"status_text\":\"Claimed\",\"cost_role_text\":\"TikTok Shop coupons\",\"discount_text\":\"30% off\",\"threshold_text\":\"on orders over Rp500rb\",\"use_limit_text\":\"For eligible products.\",\"orientation_text\":\"\",\"odp_schema\":\"\",\"scope_text\":\"\",\"exclusions_text\":\"\",\"currency_symbol\":\"Rp\",\"button_text\":\"Use\",\"valid_time_text\":\"Expires in 21 hours\",\"vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on-splitscreen&voucher_type_id=7713486999704848129&voucher_id=7713798421673264914&biz_code=0&bcm_coupon_id=d094067d46718c1909620a3682a0f9ec\",\"valid_time_text_style\":1,\"claim_limit_text\":\"\",\"shop_name_text\":\"Platform\",\"residual_quantity_text\":\"\",\"used_count\":0,\"total_count\":0,\"claimed_count\":0,\"residual_quantity_text_style\":0,\"full_vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on&voucher_type_id=7713486999704848129&voucher_id=7713798421673264914&biz_code=0&bcm_coupon_id=d094067d46718c1909620a3682a0f9ec\",\"unusable_reason_text\":\"\",\"button_state\":0,\"shop_schema\":\"\",\"discount_limit\":\"500000\",\"discount_limit_text\":\"max Rp500rb off\",\"applicable_shipping_text\":\"\",\"shop_photo\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"voucher_display_type\":1,\"tc_lines\":[{\"key\":\"Terms and conditions\",\"value\":\"ec_shop_coupon_cell_tc_tcdetail_content\",\"type\":9,\"item_key\":\"\",\"link\":\"\",\"is_from_tc_data\":true}],\"da_info\":\"{\\\"coupon_style\\\":\\\"normal\\\",\\\"template_key\\\":\\\"co_funded_product\\\",\\\"valid_time_start\\\":0,\\\"threshold_amount\\\":\\\"500000\\\",\\\"shop_id\\\":\\\"\\\",\\\"coupon_id\\\":\\\"7713798421673264914\\\",\\\"task_type\\\":\\\"no\\\",\\\"residual_claim_quantity\\\":\\\"\\\",\\\"is_coupon_usable\\\":1,\\\"source_key\\\":\\\"\\\",\\\"instance_key\\\":\\\"\\\",\\\"coupon_type\\\":\\\"1\\\",\\\"is_from_cashback\\\":0,\\\"dmp_set_id\\\":\\\"un01503585\\\",\\\"valid_time_end\\\":0,\\\"promotion_label_level\\\":\\\"\\\",\\\"coupon_name\\\":\\\"30\\\",\\\"coupon_type_info\\\":\\\"{\\\\\\\"cost_role\\\\\\\":\\\\\\\"mixed\\\\\\\",\\\\\\\"business_type\\\\\\\":\\\\\\\"min_spend_discount\\\\\\\",\\\\\\\"user_type\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"task_type\\\\\\\":\\\\\\\"no\\\\\\\",\\\\\\\"use_channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"extra_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"coupon_enhance_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"logistics_services\\\\\\\":\\\\\\\"\\\\\\\"}\\\",\\\"rights_cnt\\\":0,\\\"coupon_enhance_info\\\":\\\"\\\",\\\"benefit_type\\\":\\\"\\\",\\\"coupon_logo_type\\\":null,\\\"unusable_reason_type\\\":\\\"\\\",\\\"coupon_cost_role\\\":\\\"mixed\\\",\\\"rights_content\\\":\\\"\\\",\\\"coupon_amount_value\\\":\\\"500000\\\",\\\"coupon_deduction_value\\\":\\\"\\\",\\\"is_plus_tagged\\\":0,\\\"coupon_type_id\\\":\\\"7713486999704848129\\\",\\\"coupon_cnt\\\":1,\\\"available_limit\\\":\\\"\\\",\\\"promotion_code\\\":\\\"\\\",\\\"product_scope\\\":0,\\\"promotion_container_type\\\":\\\"commodity_coupons\\\",\\\"coupon_threshold_value\\\":\\\"500000\\\",\\\"is_plus_tag\\\":0}\"},\"7713486999704995585\":{\"voucher_id\":\"7713798449011443464\",\"voucher_type_id\":\"7713486999704995585\",\"status\":1,\"cost_type\":1,\"cost_role\":3,\"reduction_type\":2,\"claim_user_type\":1,\"use_limit_type\":2,\"claim_time\":1796008663,\"usable_start_time\":1795971600,\"usable_end_time\":1796083200,\"main_order_id\":\"\",\"face_value\":\"20\",\"voucher_business_type\":\"1\",\"cost_role_id\":\"1525653\",\"vap_schema_type\":1,\"background\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"selected\":false,\"promotion_id\":\"\",\"is_best\":false,\"selectable\":true,\"has_multi_count\":false,\"status_text\":\"Claimed\",\"cost_role_text\":\"TikTok Shop coupons\",\"discount_text\":\"20% off\",\"threshold_text\":\"on orders over Rp150rb\",\"use_limit_text\":\"For eligible products.\",\"orientation_text\":\"\",\"odp_schema\":\"\",\"scope_text\":\"\",\"exclusions_text\":\"\",\"currency_symbol\":\"Rp\",\"button_text\":\"Use\",\"valid_time_text\":\"Expires in 21 hours\",\"vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on-splitscreen&voucher_type_id=7713486999704995585&voucher_id=7713798449011443464&biz_code=0&bcm_coupon_id=5e864ab2aae00526c6f6862d15060bca\",\"valid_time_text_style\":1,\"claim_limit_text\":\"\",\"shop_name_text\":\"Platform\",\"residual_quantity_text\":\"\",\"used_count\":0,\"total_count\":0,\"claimed_count\":0,\"residual_quantity_text_style\":0,\"full_vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on&voucher_type_id=7713486999704995585&voucher_id=7713798449011443464&biz_code=0&bcm_coupon_id=5e864ab2aae00526c6f6862d15060bca\",\"unusable_reason_text\":\"\",\"button_state\":0,\"shop_schema\":\"\",\"discount_limit\":\"800000\",\"discount_limit_text\":\"max Rp800rb off\",\"applicable_shipping_text\":\"\",\"shop_photo\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"voucher_display_type\":1,\"tc_lines\":[{\"key\":\"Terms and conditions\",\"value\":\"ec_shop_coupon_cell_tc_tcdetail_content\",\"type\":9,\"item_key\":\"\",\"link\":\"\",\"is_from_tc_data\":true}],\"da_info\":\"{\\\"coupon_id\\\":\\\"7713798449011443464\\\",\\\"coupon_type_id\\\":\\\"7713486999704995585\\\",\\\"task_type\\\":\\\"no\\\",\\\"is_coupon_usable\\\":1,\\\"product_scope\\\":0,\\\"shop_id\\\":\\\"\\\",\\\"residual_claim_quantity\\\":\\\"\\\",\\\"template_key\\\":\\\"co_funded_product\\\",\\\"valid_time_end\\\":0,\\\"coupon_deduction_value\\\":\\\"\\\",\\\"coupon_type_info\\\":\\\"{\\\\\\\"cost_role\\\\\\\":\\\\\\\"mixed\\\\\\\",\\\\\\\"business_type\\\\\\\":\\\\\\\"min_spend_discount\\\\\\\",\\\\\\\"user_type\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"task_type\\\\\\\":\\\\\\\"no\\\\\\\",\\\\\\\"use_channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"extra_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"coupon_enhance_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"logistics_services\\\\\\\":\\\\\\\"\\\\\\\"}\\\",\\\"rights_cnt\\\":0,\\\"valid_time_start\\\":0,\\\"benefit_type\\\":\\\"\\\",\\\"coupon_type\\\":\\\"1\\\",\\\"promotion_label_level\\\":\\\"\\\",\\\"promotion_code\\\":\\\"\\\",\\\"coupon_enhance_info\\\":\\\"\\\",\\\"rights_content\\\":\\\"\\\",\\\"promotion_container_type\\\":\\\"commodity_coupons\\\",\\\"coupon_amount_value\\\":\\\"800000\\\",\\\"available_limit\\\":\\\"\\\",\\\"coupon_logo_type\\\":null,\\\"is_plus_tagged\\\":0,\\\"coupon_name\\\":\\\"20\\\",\\\"coupon_cost_role\\\":\\\"mixed\\\",\\\"coupon_style\\\":\\\"normal\\\",\\\"is_from_cashback\\\":0,\\\"dmp_set_id\\\":\\\"un01504481\\\",\\\"is_plus_tag\\\":0,\\\"instance_key\\\":\\\"\\\",\\\"threshold_amount\\\":\\\"150000\\\",\\\"unusable_reason_type\\\":\\\"\\\",\\\"source_key\\\":\\\"\\\",\\\"coupon_threshold_value\\\":\\\"150000\\\",\\\"coupon_cnt\\\":1}\"},\"7713224071253935873\":{\"voucher_id\":\"7713798427041335047\",\"voucher_type_id\":\"7713224071253935873\",\"status\":1,\"cost_type\":1,\"cost_role\":3,\"reduction_type\":2,\"claim_user_type\":1,\"use_limit_type\":2,\"claim_time\":1796008663,\"usable_start_time\":1795971600,\"usable_end_time\":1796083200,\"main_order_id\":\"\",\"face_value\":\"20\",\"voucher_business_type\":\"1\",\"cost_role_id\":\"1525653\",\"vap_schema_type\":1,\"background\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a2a729e32636788ea4ed9cc5a314e01.png~tplv-aphluv4xwc-resize-png:800:800.png?dr=15580&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"selected\":false,\"promotion_id\":\"\",\"is_best\":false,\"selectable\":true,\"has_multi_count\":false,\"status_text\":\"Claimed\",\"cost_role_text\":\"TikTok Shop coupons\",\"discount_text\":\"20% off\",\"threshold_text\":\"on orders over Rp75rb\",\"use_limit_text\":\"For eligible products.\",\"orientation_text\":\"\",\"odp_schema\":\"\",\"scope_text\":\"\",\"exclusions_text\":\"\",\"currency_symbol\":\"Rp\",\"button_text\":\"Use\",\"valid_time_text\":\"Expires in 21 hours\",\"vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on-splitscreen&voucher_type_id=7713224071253935873&voucher_id=7713798427041335047&biz_code=0&bcm_coupon_id=fad14088f7d2a63ff0aa578ed3fd597f\",\"valid_time_text_style\":1,\"claim_limit_text\":\"\",\"shop_name_text\":\"Platform\",\"residual_quantity_text\":\"\",\"used_count\":0,\"total_count\":0,\"claimed_count\":0,\"residual_quantity_text_style\":0,\"full_vap_schema\":\"aweme://roma_redirect/?spark_page=marketing-add-on&voucher_type_id=7713224071253935873&voucher_id=7713798427041335047&biz_code=0&bcm_coupon_id=fad14088f7d2a63ff0aa578ed3fd597f\",\"unusable_reason_text\":\"\",\"button_state\":0,\"shop_schema\":\"\",\"discount_limit\":\"50000\",\"discount_limit_text\":\"max Rp50rb off\",\"applicable_shipping_text\":\"\",\"shop_photo\":{\"height\":800,\"width\":800,\"uri\":\"tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png\",\"url_list\":[\"https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\",\"https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a953e0b544174583c08986096e8a8e0e.png~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=33586efc&shcp=9b759fb9&idc=my&from=861433596\"]},\"voucher_display_type\":1,\"tc_lines\":[{\"key\":\"Terms and conditions\",\"value\":\"ec_shop_coupon_cell_tc_tcdetail_content\",\"type\":9,\"item_key\":\"\",\"link\":\"\",\"is_from_tc_data\":true}],\"da_info\":\"{\\\"coupon_type\\\":\\\"1\\\",\\\"shop_id\\\":\\\"\\\",\\\"rights_cnt\\\":0,\\\"valid_time_start\\\":0,\\\"coupon_name\\\":\\\"20\\\",\\\"threshold_amount\\\":\\\"75000\\\",\\\"coupon_cost_role\\\":\\\"mixed\\\",\\\"source_key\\\":\\\"\\\",\\\"promotion_container_type\\\":\\\"commodity_coupons\\\",\\\"coupon_amount_value\\\":\\\"50000\\\",\\\"benefit_type\\\":\\\"\\\",\\\"coupon_type_info\\\":\\\"{\\\\\\\"cost_role\\\\\\\":\\\\\\\"mixed\\\\\\\",\\\\\\\"business_type\\\\\\\":\\\\\\\"min_spend_discount\\\\\\\",\\\\\\\"user_type\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"task_type\\\\\\\":\\\\\\\"no\\\\\\\",\\\\\\\"use_channel\\\\\\\":\\\\\\\"all\\\\\\\",\\\\\\\"extra_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"coupon_enhance_info\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"logistics_services\\\\\\\":\\\\\\\"\\\\\\\"}\\\",\\\"is_from_cashback\\\":0,\\\"coupon_enhance_info\\\":\\\"\\\",\\\"coupon_threshold_value\\\":\\\"75000\\\",\\\"is_plus_tag\\\":0,\\\"coupon_logo_type\\\":null,\\\"is_coupon_usable\\\":1,\\\"coupon_id\\\":\\\"7713798427041335047\\\",\\\"task_type\\\":\\\"no\\\",\\\"promotion_label_level\\\":\\\"\\\",\\\"rights_content\\\":\\\"\\\",\\\"valid_time_end\\\":0,\\\"coupon_cnt\\\":1,\\\"coupon_type_id\\\":\\\"7713224071253935873\\\",\\\"promotion_code\\\":\\\"\\\",\\\"product_scope\\\":0,\\\"coupon_deduction_value\\\":\\\"\\\",\\\"is_plus_tagged\\\":0,\\\"coupon_style\\\":\\\"normal\\\",\\\"template_key\\\":\\\"co_funded_product\\\",\\\"instance_key\\\":\\\"\\\",\\\"available_limit\\\":\\\"\\\",\\\"residual_claim_quantity\\\":\\\"\\\",\\\"unusable_reason_type\\\":\\\"\\\",\\\"dmp_set_id\\\":\\\"un01503585\\\"}\"}}}}"
+  },
+  "redirectURL": "",
+  "headersSize": 1269,
+  "bodySize": 4972,
+  "_status": "completed",
+  "_startTimestamp": 1796008662192034,
+  "_endTimestamp": 1796008662210868
+ },
+ "cache": {},
+ "timings": {
+  "send": -1,
+  "wait": -1,
+  "receive": -1
+ },
+ "serverIPAddress": "34.36.71.42",
+ "connection": "8232",
+ "comment": "",
+ "_id": 4815,
+ "_uid": "58dc1a75-b211-4218-9879-16dac2ee35a5",
+ "_cid": 8232,
+ "_ctime": 1796008060504,
+ "_sid": 345,
+ "_stime": 1796008661857,
+ "_serverAddress": "34.36.71.42",
+ "_serverAddressFamily": 0,
+ "_serverPort": 443,
+ "_clientAddress": "192.168.1.13",
+ "_clientAddressFamily": 0,
+ "_clientPort": 40453
+}

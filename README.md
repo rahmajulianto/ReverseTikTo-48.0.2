@@ -11,14 +11,19 @@ lokal tanpa device, sudah cocok byte-per-byte dengan capture asli.
 tiktok_48.0.2/
 ├── pyproject.toml
 ├── README.md
-└── src/
-    ├── __init__.py     # API publik: sign(), PERSONA, SAMPLE_*
-    ├── __main__.py     # python -m src
-    ├── client.py       # orkestrator: bangun header + kirim HTTP (opsional)
-    ├── x_argus.py      # X-Argus: protobuf, SM3, Simon-128/256, AES-128-CBC
-    ├── x_gorgon.py     # X-Gorgon: prefix 8404801f + keystream 48.0.2
-    └── x_ladon.py      # X-Ladon: cipher blok 34 ronde
+├── src/
+│   ├── __init__.py     # API publik: sign(), PERSONA, SAMPLE_*
+│   ├── __main__.py     # python -m src
+│   ├── client.py       # orkestrator: bangun header + kirim HTTP (opsional)
+│   ├── x_argus.py      # X-Argus: protobuf, SM3, Simon-128/256, AES-128-CBC
+│   ├── x_gorgon.py     # X-Gorgon: prefix 8404801f + keystream 48.0.2
+│   └── x_ladon.py      # X-Ladon: cipher blok 34 ronde
+└── traffic/            # contoh request+response asli (status 200) dari app
+    ├── README.md       # tabel endpoint: mall, shop, cart, voucher, bill, feed
+    └── *.json          # entry HAR lengkap per endpoint
 ```
+
+Contoh traffic (semua `code:0` / status 200 dari server asli): `traffic/README.md`.
 
 ## Syarat
 
