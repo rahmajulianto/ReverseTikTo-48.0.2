@@ -1,0 +1,15 @@
+POST /api/v2/mall/shop_tab/reach/get?device_platform=android&os=android&ssmix=a&_rticket=1795927075236&channel=googleplay&aid=1233&app_name=musical_ly&version_code=480002&version_name=48.0.2&manifest_version_code=2024800020&update_version_code=2024800020&ab_version=48.0.2&resolution=1080*2122&dpi=460&device_type=Redmi%20Note%207&device_brand=Xiaomi&language=en&os_api=29&os_version=10&ac=wifi&is_pad=0&current_region=ID&app_type=normal&sys_region=US&last_install_time=1795920920&timezone_name=GMT&residence=ID&app_language=en&timezone_offset=0&host_abi=arm64-v8a&locale=en&ac2=wifi&uoo=0&op_region=ID&build_number=48.0.2&region=US&ts=1795927074&iid=7713413327398340373&device_id=7713412407414343188 HTTP/2
+host: oec22-normal-alisg.tokopediax.com
+content-length: 37
+x-ss-req-ticket: 1795927075659
+x-ss-stub: 5AEB49CA793A2797A969548F9E20E7DC
+x-tt-dp: 1233
+x-khronos: 1795927076
+x-argus: i8mxbEd3LKElXrqI9vlQvGBDXTFGdX4i6VBMPYMKycjzQmRnEUCsLMRwDVWjNU7yYMOkEUMInOLM7oVJ5v9gZB2dprcVegEUAPJtcZZ/FZy6sLPU8ZK1hysCLCTosiQ0TUui/9plUn2+WlWDGTLf/nNrvXT+cfAenPWj45qYLb0dof+gTQ/aQ9UR96PwNZVrd1bvPnOCG5bTLng2vuzcKu1wvvV5bgIci8mrbPPquUps9HAEAlxRfEuvx5W/Zts+p6gtUGmKuEaTeWiOKfzenXCtGpmrH+OoIY5o4KaDGUqFJpBnegoSB+bHeWoqj6niGHawvS9EVnR9/3eI4pbD8LxTePrNvp8hQ2jTSBwjexwLaRxWbnqgFBqwmTL/LD+iuG7EedMjUqQNaR3SPWV/sAdqs2V5JUZnCZRzzp0QdFWRWKlO8NFRABGg5dtdtjc/RQfESk6qGBCUNonJVDTHZUoij7d0m6Qo9pQKacYbKA+73l2I2B4CpOfDEj0iFX4M+T7wRbFVdxVPDx4I4ZfR65S6H8khYNE/AdT+RTeMEjRFHBeowDb4tlv7toXcjALhstoSpkEExfvPm8WtPylmKKjNOKZ2SUJ1g88u9IshpzSiRx76ZJz1Ph0eHF2lI50bEDEPJMFyUiz7X+0xwwPJHJwcNR5CiEH+9AVPXL0aqfyTlSIng57LPXf9/ujqNNDAbrh7aHiRoMCBw23AVTG6XE1W
+x-gorgon: 8404801f00007c18b11909d95286a46365278d15626573fd9849
+x-ladon: rtipNkgeLC2Y8jNimgqPbXBpzq+3HJPKy3aGfufN4Ur7Znjk
+x-ss-stub: 5AEB49CA793A2797A969548F9E20E7DC
+content-type: application/json
+user-agent: com.zhiliaoapp.musically/2024800020 (Linux; U; Android 10; en; Redmi Note 7; Build/QKQ1.190910.002; Cronet/TTNetVersion:61c46069 2026-11-11 QuicVersion:11b0c8c6 2026-10-27)
+
+{"mall_version":"v3","reach_scene":2}
